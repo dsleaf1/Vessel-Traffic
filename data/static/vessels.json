@@ -114,7 +114,7 @@
   "imo": 9730878,
   "name": "CABO FUJI",
   "type": 80,
-  "updated": "2026-11-28T17:45:13+00:00"
+  "updated": "2026-11-29T20:57:22+00:00"
  },
  "366341000": {
   "destination": "US CLM",
@@ -179,7 +179,7 @@
   "imo": 7808152,
   "name": "WSF SEALTH",
   "type": 60,
-  "updated": "2026-11-27T08:07:53+00:00"
+  "updated": "2026-11-29T20:55:57+00:00"
  },
  "366767140": {
   "destination": "NORTH SOUND OPS",
@@ -283,7 +283,7 @@
   "imo": 0,
   "name": "SIOUX ARROW",
   "type": 53,
-  "updated": "2026-11-28T23:01:40+00:00"
+  "updated": "2026-11-29T20:57:54+00:00"
  },
  "366975190": {
   "destination": "ANACORTES",
@@ -311,6 +311,19 @@
   "type": 22,
   "updated": "2026-11-28T09:24:23+00:00"
  },
+ "367006570": {
+  "destination": "ANACORTES, WA",
+  "dimension": {
+   "A": 120,
+   "B": 23,
+   "C": 11,
+   "D": 12
+  },
+  "imo": 8117952,
+  "name": "JEFFREY S",
+  "type": 52,
+  "updated": "2026-11-29T20:56:53+00:00"
+ },
  "367048390": {
   "destination": "PT TOWNSEND",
   "dimension": {
@@ -335,7 +348,7 @@
   "imo": 9351062,
   "name": "OVERSEAS HOUSTON",
   "type": 80,
-  "updated": "2026-11-29T12:39:48+00:00"
+  "updated": "2026-11-29T20:57:47+00:00"
  },
  "367115000": {
   "destination": "",
@@ -387,7 +400,7 @@
   "imo": 8978485,
   "name": "NRC COLUMBIA",
   "type": 54,
-  "updated": "2026-11-29T12:38:55+00:00"
+  "updated": "2026-11-29T20:56:55+00:00"
  },
  "367144000": {
   "destination": "KETCHIKAN",
@@ -504,7 +517,7 @@
   "imo": 0,
   "name": "ZEALOT",
   "type": 30,
-  "updated": "2026-11-27T08:09:07+00:00"
+  "updated": "2026-11-29T20:57:09+00:00"
  },
  "367463310": {
   "destination": "ANACORTES",
@@ -608,7 +621,7 @@
   "imo": 9838333,
   "name": "AMER CONSTELLATION",
   "type": 60,
-  "updated": "2026-11-29T03:40:00+00:00"
+  "updated": "2026-11-29T20:58:01+00:00"
  },
  "367765000": {
   "destination": "BELLINGHAM",
@@ -933,7 +946,20 @@
   "imo": 9718894,
   "name": "SILVER JOAN",
   "type": 80,
-  "updated": "2026-11-29T12:39:40+00:00"
+  "updated": "2026-11-29T20:57:40+00:00"
+ },
+ "538005036": {
+  "destination": "US OTS",
+  "dimension": {
+   "A": 103,
+   "B": 30,
+   "C": 7,
+   "D": 16
+  },
+  "imo": 9492361,
+  "name": "PALANCA THUNDER",
+  "type": 89,
+  "updated": "2026-11-29T20:55:49+00:00"
  },
  "538006500": {
   "destination": "USFDT",
@@ -975,7 +1001,7 @@
   "updated": "2026-11-22T22:53:32+00:00"
  },
  "563345200": {
-  "destination": "",
+  "destination": "US FDT",
   "dimension": {
    "A": 188,
    "B": 42,
@@ -985,7 +1011,7 @@
   "imo": 1071018,
   "name": "AURORA BOREALIS",
   "type": 80,
-  "updated": "2026-11-28T17:45:07+00:00"
+  "updated": "2026-11-29T20:55:47+00:00"
  },
  "636024866": {
   "destination": "CHERRY POINT",
@@ -998,7 +1024,7 @@
   "imo": 1075325,
   "name": "CHAMPION TRADER",
   "type": 80,
-  "updated": "2026-11-29T12:40:05+00:00"
+  "updated": "2026-11-29T20:58:05+00:00"
  },
  "636093177": {
   "destination": "CAPRR>CAVAN",
