@@ -12,6 +12,19 @@
   "type": 0,
   "updated": "2026-11-22T17:43:10+00:00"
  },
+ "303442000": {
+  "destination": "PORT MELLON",
+  "dimension": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0
+  },
+  "imo": 8842442,
+  "name": "HERCULES",
+  "type": 52,
+  "updated": "2026-11-29T03:41:00+00:00"
+ },
  "311001157": {
   "destination": "JPKWS>USFDT",
   "dimension": {
@@ -127,7 +140,7 @@
   "imo": 7308322,
   "name": "WESTWARD",
   "type": 30,
-  "updated": "2026-11-28T22:58:55+00:00"
+  "updated": "2026-11-29T03:40:56+00:00"
  },
  "366695810": {
   "destination": "LOCAL SHIFTS",
@@ -205,7 +218,7 @@
   "imo": 8835360,
   "name": "WSF YAKIMA",
   "type": 0,
-  "updated": "2026-11-28T17:46:17+00:00"
+  "updated": "2026-11-29T03:40:24+00:00"
  },
  "366773090": {
   "destination": "",
@@ -232,6 +245,19 @@
   "name": "PROTECTOR",
   "type": 52,
   "updated": "2026-11-26T05:16:36+00:00"
+ },
+ "366919770": {
+  "destination": "CHERRY POINT",
+  "dimension": {
+   "A": 10,
+   "B": 19,
+   "C": 6,
+   "D": 6
+  },
+  "imo": 9253583,
+  "name": "LYNN MARIE",
+  "type": 52,
+  "updated": "2026-11-29T03:40:13+00:00"
  },
  "366936650": {
   "destination": "SHELTER BAY",
@@ -297,6 +323,19 @@
   "name": "KARLUK",
   "type": 30,
   "updated": "2026-11-27T18:11:22+00:00"
+ },
+ "367109000": {
+  "destination": "ANACORTES",
+  "dimension": {
+   "A": 149,
+   "B": 34,
+   "C": 11,
+   "D": 21
+  },
+  "imo": 9351062,
+  "name": "OVERSEAS HOUSTON",
+  "type": 80,
+  "updated": "2026-11-29T03:39:47+00:00"
  },
  "367115000": {
   "destination": "",
@@ -465,7 +504,7 @@
   "imo": 0,
   "name": "ZORRO",
   "type": 37,
-  "updated": "2026-11-28T01:29:32+00:00"
+  "updated": "2026-11-29T03:41:35+00:00"
  },
  "367499470": {
   "destination": "ANACORTES",
@@ -504,7 +543,7 @@
   "imo": 0,
   "name": "HENRY ISLAND",
   "type": 70,
-  "updated": "2026-11-28T01:28:55+00:00"
+  "updated": "2026-11-29T03:40:57+00:00"
  },
  "367677130": {
   "destination": "PORT ANGELES",
@@ -556,7 +595,7 @@
   "imo": 9838333,
   "name": "AMER CONSTELLATION",
   "type": 60,
-  "updated": "2026-11-28T17:46:00+00:00"
+  "updated": "2026-11-29T03:40:00+00:00"
  },
  "367765000": {
   "destination": "BELLINGHAM",
@@ -582,7 +621,7 @@
   "imo": 0,
   "name": "SEA BEAR",
   "type": 37,
-  "updated": "2026-11-28T22:58:57+00:00"
+  "updated": "2026-11-29T03:40:57+00:00"
  },
  "368004090": {
   "destination": "ANACORTES",
@@ -673,7 +712,7 @@
   "imo": 0,
   "name": "GALLIVANT",
   "type": 37,
-  "updated": "2026-11-28T09:23:07+00:00"
+  "updated": "2026-11-29T03:41:08+00:00"
  },
  "368199130": {
   "destination": "ANACORTES",
@@ -686,7 +725,7 @@
   "imo": 0,
   "name": "DAYBREAK",
   "type": 37,
-  "updated": "2026-11-28T23:00:12+00:00"
+  "updated": "2026-11-29T03:42:11+00:00"
  },
  "368240710": {
   "destination": "ANACORTES",
@@ -699,7 +738,7 @@
   "imo": 0,
   "name": "DIVERTIMENTO",
   "type": 37,
-  "updated": "2026-11-28T09:23:12+00:00"
+  "updated": "2026-11-29T03:41:14+00:00"
  },
  "368282930": {
   "destination": "ANACORTES",
@@ -868,7 +907,7 @@
   "imo": 9901415,
   "name": "ASPEN EXPRESS",
   "type": 80,
-  "updated": "2026-11-28T17:46:19+00:00"
+  "updated": "2026-11-29T03:40:19+00:00"
  },
  "477854600": {
   "destination": "US OTS",
@@ -883,8 +922,21 @@
   "type": 80,
   "updated": "2026-11-28T17:45:40+00:00"
  },
+ "538006500": {
+  "destination": "USFDT",
+  "dimension": {
+   "A": 148,
+   "B": 35,
+   "C": 20,
+   "D": 12
+  },
+  "imo": 9718765,
+  "name": "NAKHAL SILVER",
+  "type": 80,
+  "updated": "2026-11-29T03:40:44+00:00"
+ },
  "563080300": {
-  "destination": "USOTS",
+  "destination": "CAVAN",
   "dimension": {
    "A": 178,
    "B": 21,
@@ -894,7 +946,7 @@
   "imo": 9859313,
   "name": "CD CALLAO",
   "type": 70,
-  "updated": "2026-11-28T17:46:30+00:00"
+  "updated": "2026-11-29T03:40:34+00:00"
  },
  "563269500": {
   "destination": "US OTS",
@@ -933,7 +985,7 @@
   "imo": 1075325,
   "name": "CHAMPION TRADER",
   "type": 80,
-  "updated": "2026-11-28T17:46:05+00:00"
+  "updated": "2026-11-29T03:40:05+00:00"
  },
  "636093177": {
   "destination": "CAPRR>CAVAN",
