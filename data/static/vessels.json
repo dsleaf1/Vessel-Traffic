@@ -140,7 +140,7 @@
   "imo": 7308322,
   "name": "WESTWARD",
   "type": 30,
-  "updated": "2026-11-29T03:40:56+00:00"
+  "updated": "2026-11-29T12:41:04+00:00"
  },
  "366695810": {
   "destination": "LOCAL SHIFTS",
@@ -335,7 +335,7 @@
   "imo": 9351062,
   "name": "OVERSEAS HOUSTON",
   "type": 80,
-  "updated": "2026-11-29T03:39:47+00:00"
+  "updated": "2026-11-29T12:39:48+00:00"
  },
  "367115000": {
   "destination": "",
@@ -387,7 +387,7 @@
   "imo": 8978485,
   "name": "NRC COLUMBIA",
   "type": 54,
-  "updated": "2026-11-23T13:40:57+00:00"
+  "updated": "2026-11-29T12:38:55+00:00"
  },
  "367144000": {
   "destination": "KETCHIKAN",
@@ -440,6 +440,19 @@
   "name": "WENDY SEAA",
   "type": 30,
   "updated": "2026-11-28T17:45:55+00:00"
+ },
+ "367353090": {
+  "destination": "PORT ANGELES, WA",
+  "dimension": {
+   "A": 150,
+   "B": 33,
+   "C": 19,
+   "D": 13
+  },
+  "imo": 9408114,
+  "name": "SUNSHINE STATE",
+  "type": 80,
+  "updated": "2026-11-29T12:41:18+00:00"
  },
  "367371840": {
   "destination": "ANACORTES",
@@ -543,7 +556,7 @@
   "imo": 0,
   "name": "HENRY ISLAND",
   "type": 70,
-  "updated": "2026-11-29T03:40:57+00:00"
+  "updated": "2026-11-29T12:40:58+00:00"
  },
  "367677130": {
   "destination": "PORT ANGELES",
@@ -621,7 +634,7 @@
   "imo": 0,
   "name": "SEA BEAR",
   "type": 37,
-  "updated": "2026-11-29T03:40:57+00:00"
+  "updated": "2026-11-29T12:40:58+00:00"
  },
  "368004090": {
   "destination": "ANACORTES",
@@ -738,7 +751,7 @@
   "imo": 0,
   "name": "DIVERTIMENTO",
   "type": 37,
-  "updated": "2026-11-29T03:41:14+00:00"
+  "updated": "2026-11-29T12:41:12+00:00"
  },
  "368282930": {
   "destination": "ANACORTES",
@@ -920,7 +933,7 @@
   "imo": 9718894,
   "name": "SILVER JOAN",
   "type": 80,
-  "updated": "2026-11-28T17:45:40+00:00"
+  "updated": "2026-11-29T12:39:40+00:00"
  },
  "538006500": {
   "destination": "USFDT",
@@ -985,7 +998,7 @@
   "imo": 1075325,
   "name": "CHAMPION TRADER",
   "type": 80,
-  "updated": "2026-11-29T03:40:05+00:00"
+  "updated": "2026-11-29T12:40:05+00:00"
  },
  "636093177": {
   "destination": "CAPRR>CAVAN",
