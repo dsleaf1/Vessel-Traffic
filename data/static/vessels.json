@@ -335,7 +335,7 @@
   "imo": 0,
   "name": "KARLUK",
   "type": 30,
-  "updated": "2026-11-27T18:11:22+00:00"
+  "updated": "2026-11-30T02:35:20+00:00"
  },
  "367109000": {
   "destination": "ANACORTES",
@@ -348,7 +348,7 @@
   "imo": 9351062,
   "name": "OVERSEAS HOUSTON",
   "type": 80,
-  "updated": "2026-11-29T20:57:47+00:00"
+  "updated": "2026-11-30T02:33:48+00:00"
  },
  "367115000": {
   "destination": "",
@@ -465,7 +465,7 @@
   "imo": 9408114,
   "name": "SUNSHINE STATE",
   "type": 80,
-  "updated": "2026-11-29T12:41:18+00:00"
+  "updated": "2026-11-30T02:35:16+00:00"
  },
  "367371840": {
   "destination": "ANACORTES",
@@ -491,7 +491,7 @@
   "imo": 0,
   "name": "GUEMES",
   "type": 60,
-  "updated": "2026-11-27T08:08:35+00:00"
+  "updated": "2026-11-30T02:32:39+00:00"
  },
  "367420850": {
   "destination": "ANACORTES MARINA",
@@ -569,7 +569,7 @@
   "imo": 0,
   "name": "HENRY ISLAND",
   "type": 70,
-  "updated": "2026-11-29T12:40:58+00:00"
+  "updated": "2026-11-30T02:35:00+00:00"
  },
  "367677130": {
   "destination": "PORT ANGELES",
@@ -621,7 +621,7 @@
   "imo": 9838333,
   "name": "AMER CONSTELLATION",
   "type": 60,
-  "updated": "2026-11-29T20:58:01+00:00"
+  "updated": "2026-11-30T02:34:02+00:00"
  },
  "367765000": {
   "destination": "BELLINGHAM",
@@ -660,7 +660,7 @@
   "imo": 0,
   "name": "NORDLAND II",
   "type": 69,
-  "updated": "2026-11-28T17:44:43+00:00"
+  "updated": "2026-11-30T02:34:02+00:00"
  },
  "368013040": {
   "destination": "ELLIOTT BAY",
@@ -764,7 +764,7 @@
   "imo": 0,
   "name": "DIVERTIMENTO",
   "type": 37,
-  "updated": "2026-11-29T12:41:12+00:00"
+  "updated": "2026-11-30T02:35:13+00:00"
  },
  "368282930": {
   "destination": "ANACORTES",
@@ -819,7 +819,7 @@
   "updated": "2026-11-22T09:57:29+00:00"
  },
  "368430490": {
-  "destination": "US^0U5S>02JK",
+  "destination": "US^0U5S>?? ???",
   "dimension": {
    "A": 20,
    "B": 20,
@@ -829,7 +829,7 @@
   "imo": 9258806,
   "name": "TUG RESPONSE",
   "type": 52,
-  "updated": "2026-11-25T23:19:17+00:00"
+  "updated": "2026-11-30T02:34:30+00:00"
  },
  "368526000": {
   "destination": "",
@@ -933,7 +933,7 @@
   "imo": 9901415,
   "name": "ASPEN EXPRESS",
   "type": 80,
-  "updated": "2026-11-29T03:40:19+00:00"
+  "updated": "2026-11-30T02:34:47+00:00"
  },
  "477854600": {
   "destination": "US OTS",
@@ -946,7 +946,7 @@
   "imo": 9718894,
   "name": "SILVER JOAN",
   "type": 80,
-  "updated": "2026-11-29T20:57:40+00:00"
+  "updated": "2026-11-30T02:33:40+00:00"
  },
  "538005036": {
   "destination": "US OTS",
@@ -1024,7 +1024,7 @@
   "imo": 1075325,
   "name": "CHAMPION TRADER",
   "type": 80,
-  "updated": "2026-11-29T20:58:05+00:00"
+  "updated": "2026-11-30T02:34:06+00:00"
  },
  "636093177": {
   "destination": "CAPRR>CAVAN",
