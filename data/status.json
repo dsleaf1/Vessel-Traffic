@@ -1,13 +1,16 @@
 {
- "connection_problems": [],
+ "connection_problems": [
+  "attempt 1: TimeoutError: timed out during opening handshake",
+  "attempt 2: TimeoutError: timed out during opening handshake"
+ ],
  "error": null,
- "last_run_utc": "2026-11-30T02:31:55Z",
+ "last_run_utc": "2026-11-30T12:18:03Z",
  "listen_seconds": 180,
- "messages": 61,
- "rows_saved": 13,
+ "messages": 57,
+ "rows_saved": 17,
  "vessels": {
-  "drop": 20,
+  "drop": 15,
   "keep": 3,
-  "unknown": 9
+  "unknown": 12
  }
 }
