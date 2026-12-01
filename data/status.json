@@ -3,13 +3,13 @@
   "attempt 1: TimeoutError: timed out during opening handshake"
  ],
  "error": null,
- "last_run_utc": "2026-12-01T02:42:47Z",
+ "last_run_utc": "2026-12-01T19:58:14Z",
  "listen_seconds": 180,
- "messages": 60,
- "rows_saved": 15,
+ "messages": 55,
+ "rows_saved": 19,
  "vessels": {
-  "drop": 18,
-  "keep": 1,
-  "unknown": 14
+  "drop": 15,
+  "keep": 9,
+  "unknown": 8
  }
 }

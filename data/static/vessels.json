@@ -88,7 +88,7 @@
   "imo": 9492684,
   "name": "DUBLIN SEA",
   "type": 57,
-  "updated": "2026-11-26T23:58:49+00:00"
+  "updated": "2026-12-01T19:59:53+00:00"
  },
  "352001945": {
   "destination": "CAVAN>USCP4",
@@ -192,7 +192,7 @@
   "imo": 7808140,
   "name": "WSF CHELAN",
   "type": 60,
-  "updated": "2026-11-28T23:00:36+00:00"
+  "updated": "2026-12-01T20:00:35+00:00"
  },
  "366710820": {
   "destination": "WSF TERMINAL",
@@ -273,7 +273,7 @@
   "updated": "2026-11-30T12:22:58+00:00"
  },
  "366919770": {
-  "destination": "CHERRY POINT",
+  "destination": "BUOY \"R\"",
   "dimension": {
    "A": 10,
    "B": 19,
@@ -283,7 +283,7 @@
   "imo": 9253583,
   "name": "LYNN MARIE",
   "type": 52,
-  "updated": "2026-11-29T03:40:13+00:00"
+  "updated": "2026-12-01T20:02:23+00:00"
  },
  "366936650": {
   "destination": "SHELTER BAY",
@@ -517,7 +517,7 @@
   "imo": 0,
   "name": "GUEMES",
   "type": 60,
-  "updated": "2026-11-30T12:20:38+00:00"
+  "updated": "2026-12-01T20:02:44+00:00"
  },
  "367420850": {
   "destination": "ANACORTES MARINA",
@@ -569,7 +569,7 @@
   "imo": 0,
   "name": "SEA STAR 7",
   "type": 0,
-  "updated": "2026-11-28T01:29:56+00:00"
+  "updated": "2026-12-01T20:00:07+00:00"
  },
  "367573820": {
   "destination": "SEATTLE WA",
@@ -777,7 +777,7 @@
   "imo": 0,
   "name": "DAYBREAK",
   "type": 37,
-  "updated": "2026-11-29T03:42:11+00:00"
+  "updated": "2026-12-01T20:00:12+00:00"
  },
  "368240710": {
   "destination": "ANACORTES",
@@ -806,7 +806,7 @@
   "updated": "2026-11-27T18:10:21+00:00"
  },
  "368292850": {
-  "destination": "ANACOORTES",
+  "destination": "ANACORTES",
   "dimension": {
    "A": 9,
    "B": 15,
@@ -816,7 +816,7 @@
   "imo": 8987929,
   "name": "JOHN QUIGG",
   "type": 31,
-  "updated": "2026-12-01T02:46:42+00:00"
+  "updated": "2026-12-01T20:00:09+00:00"
  },
  "368313260": {
   "destination": "HOMER",
@@ -842,7 +842,7 @@
   "imo": 0,
   "name": "DUTCHMAN",
   "type": 30,
-  "updated": "2026-11-28T23:01:10+00:00"
+  "updated": "2026-12-01T20:01:20+00:00"
  },
  "368414830": {
   "destination": "BELLINGHAM",
@@ -998,7 +998,7 @@
   "imo": 9492361,
   "name": "PALANCA THUNDER",
   "type": 89,
-  "updated": "2026-11-29T20:55:49+00:00"
+  "updated": "2026-12-01T20:01:49+00:00"
  },
  "538006500": {
   "destination": "USFDT",
@@ -1025,6 +1025,19 @@
   "name": "CD CALLAO",
   "type": 70,
   "updated": "2026-11-29T03:40:34+00:00"
+ },
+ "563117900": {
+  "destination": "USOTS",
+  "dimension": {
+   "A": 154,
+   "B": 26,
+   "C": 21,
+   "D": 6
+  },
+  "imo": 9810666,
+  "name": "RHAPSODY",
+  "type": 82,
+  "updated": "2026-12-01T20:00:10+00:00"
  },
  "563269500": {
   "destination": "US OTS",
