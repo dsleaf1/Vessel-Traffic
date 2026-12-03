@@ -12,6 +12,19 @@
   "type": 0,
   "updated": "2026-11-22T17:43:10+00:00"
  },
+ "303031000": {
+  "destination": "OTS",
+  "dimension": {
+   "A": 221,
+   "B": 52,
+   "C": 23,
+   "D": 23
+  },
+  "imo": 9244063,
+  "name": "POLAR ADVENTURE",
+  "type": 80,
+  "updated": "2026-12-03T18:08:52+00:00"
+ },
  "303304000": {
   "destination": "SEATTLE",
   "dimension": {
@@ -78,7 +91,7 @@
   "updated": "2026-11-22T17:41:37+00:00"
  },
  "338227000": {
-  "destination": "LONG BEACH",
+  "destination": "HOMER",
   "dimension": {
    "A": 145,
    "B": 38,
@@ -88,7 +101,7 @@
   "imo": 9704776,
   "name": "OHIO",
   "type": 80,
-  "updated": "2026-12-02T16:03:20+00:00"
+  "updated": "2026-12-03T18:09:07+00:00"
  },
  "338616000": {
   "destination": "US OTS",
@@ -218,10 +231,10 @@
   "imo": 7808152,
   "name": "WSF SEALTH",
   "type": 60,
-  "updated": "2026-11-29T20:55:57+00:00"
+  "updated": "2026-12-03T18:08:04+00:00"
  },
  "366767140": {
-  "destination": "NORTH SOUND OPS",
+  "destination": "ANACORTES",
   "dimension": {
    "A": 26,
    "B": 21,
@@ -231,7 +244,7 @@
   "imo": 9070266,
   "name": "GARTH FOSS",
   "type": 31,
-  "updated": "2026-11-28T01:29:48+00:00"
+  "updated": "2026-12-03T18:06:47+00:00"
  },
  "366767150": {
   "destination": "FERNDALE",
@@ -361,7 +374,7 @@
   "imo": 8117952,
   "name": "JEFFREY S",
   "type": 52,
-  "updated": "2026-11-29T20:56:53+00:00"
+  "updated": "2026-12-03T18:06:11+00:00"
  },
  "367048390": {
   "destination": "PT TOWNSEND",
@@ -803,7 +816,7 @@
   "imo": 0,
   "name": "DAYBREAK",
   "type": 37,
-  "updated": "2026-12-01T20:00:12+00:00"
+  "updated": "2026-12-03T18:06:12+00:00"
  },
  "368240710": {
   "destination": "ANACORTES",
@@ -894,7 +907,7 @@
   "imo": 9258806,
   "name": "TUG RESPONSE",
   "type": 52,
-  "updated": "2026-12-01T02:46:33+00:00"
+  "updated": "2026-12-03T18:08:08+00:00"
  },
  "368526000": {
   "destination": "",
@@ -946,7 +959,7 @@
   "imo": 9272060,
   "name": "OCEAN GUARDIAN",
   "type": 98,
-  "updated": "2026-11-28T23:01:08+00:00"
+  "updated": "2026-12-03T18:07:11+00:00"
  },
  "369264000": {
   "destination": "LOCAL",
@@ -1024,7 +1037,7 @@
   "imo": 9492361,
   "name": "PALANCA THUNDER",
   "type": 89,
-  "updated": "2026-12-01T20:01:49+00:00"
+  "updated": "2026-12-03T18:07:50+00:00"
  },
  "538006500": {
   "destination": "USFDT",
