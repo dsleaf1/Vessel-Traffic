@@ -23,7 +23,7 @@
   "imo": 9244063,
   "name": "POLAR ADVENTURE",
   "type": 80,
-  "updated": "2026-12-03T18:08:52+00:00"
+  "updated": "2026-12-04T09:38:54+00:00"
  },
  "303304000": {
   "destination": "SEATTLE",
@@ -299,7 +299,7 @@
   "updated": "2026-11-30T12:22:58+00:00"
  },
  "366919770": {
-  "destination": "BUOY \"R\"",
+  "destination": "ANACORTES",
   "dimension": {
    "A": 10,
    "B": 19,
@@ -309,7 +309,7 @@
   "imo": 9253583,
   "name": "LYNN MARIE",
   "type": 52,
-  "updated": "2026-12-01T20:02:23+00:00"
+  "updated": "2026-12-04T09:41:18+00:00"
  },
  "366936650": {
   "destination": "SHELTER BAY",
@@ -362,6 +362,19 @@
   "name": "GYRFALCON",
   "type": 22,
   "updated": "2026-11-28T09:24:23+00:00"
+ },
+ "366982320": {
+  "destination": "ANACORTES",
+  "dimension": {
+   "A": 11,
+   "B": 16,
+   "C": 9,
+   "D": 3
+  },
+  "imo": 8971877,
+  "name": "MARSHALL FOSS",
+  "type": 31,
+  "updated": "2026-12-04T09:40:37+00:00"
  },
  "367006570": {
   "destination": "ANACORTES, WA",
@@ -543,7 +556,7 @@
   "imo": 9032953,
   "name": "WESTERN NAVIGATOR",
   "type": 52,
-  "updated": "2026-12-02T16:04:46+00:00"
+  "updated": "2026-12-04T09:40:47+00:00"
  },
  "367389230": {
   "destination": "THE OTHER SIDE",
@@ -699,7 +712,7 @@
   "imo": 0,
   "name": "ZENITH",
   "type": 30,
-  "updated": "2026-12-01T02:46:19+00:00"
+  "updated": "2026-12-04T09:40:18+00:00"
  },
  "367786240": {
   "destination": "ANACORTES",
@@ -790,7 +803,7 @@
   "imo": 0,
   "name": "SAN JUAN CHARGER",
   "type": 0,
-  "updated": "2026-11-28T23:01:43+00:00"
+  "updated": "2026-12-04T09:40:43+00:00"
  },
  "368170760": {
   "destination": "AK",
@@ -803,7 +816,7 @@
   "imo": 0,
   "name": "GALLIVANT",
   "type": 37,
-  "updated": "2026-11-29T03:41:08+00:00"
+  "updated": "2026-12-04T09:41:18+00:00"
  },
  "368199130": {
   "destination": "ANACORTES",
@@ -920,7 +933,7 @@
   "imo": 7809455,
   "name": "PATRICIA_LEE",
   "type": 30,
-  "updated": "2026-11-28T22:59:43+00:00"
+  "updated": "2026-12-04T09:41:42+00:00"
  },
  "369037000": {
   "destination": "ANACORTES, WA",
@@ -988,7 +1001,7 @@
   "updated": "2026-11-22T02:14:36+00:00"
  },
  "369702000": {
-  "destination": "USOTS",
+  "destination": "USBLI",
   "dimension": {
    "A": 156,
    "B": 28,
@@ -998,7 +1011,7 @@
   "imo": 9271119,
   "name": "COASTAL RELIANCE",
   "type": 89,
-  "updated": "2026-11-26T15:28:09+00:00"
+  "updated": "2026-12-04T09:39:53+00:00"
  },
  "477212800": {
   "destination": "USANC>USCPO",
@@ -1103,6 +1116,19 @@
   "name": "AURORA BOREALIS",
   "type": 80,
   "updated": "2026-11-29T20:55:47+00:00"
+ },
+ "636021942": {
+  "destination": "USOTS",
+  "dimension": {
+   "A": 149,
+   "B": 34,
+   "C": 12,
+   "D": 20
+  },
+  "imo": 9412775,
+  "name": "ST GEORGE",
+  "type": 80,
+  "updated": "2026-12-04T09:39:12+00:00"
  },
  "636024866": {
   "destination": "CHERRY POINT",
