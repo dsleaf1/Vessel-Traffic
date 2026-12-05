@@ -39,7 +39,7 @@
   "updated": "2026-11-30T12:21:53+00:00"
  },
  "303442000": {
-  "destination": "PORT MELLON",
+  "destination": "EVERETT",
   "dimension": {
    "A": 0,
    "B": 0,
@@ -49,7 +49,7 @@
   "imo": 8842442,
   "name": "HERCULES",
   "type": 52,
-  "updated": "2026-11-29T03:41:00+00:00"
+  "updated": "2026-12-05T18:13:19+00:00"
  },
  "303547000": {
   "destination": "PUGET SOUND OPS",
@@ -218,7 +218,7 @@
   "imo": 7308322,
   "name": "WESTWARD",
   "type": 30,
-  "updated": "2026-12-05T01:17:11+00:00"
+  "updated": "2026-12-05T18:11:12+00:00"
  },
  "366695810": {
   "destination": "LOCAL SHIFTS",
@@ -257,7 +257,7 @@
   "imo": 7808152,
   "name": "WSF SEALTH",
   "type": 60,
-  "updated": "2026-12-03T18:08:04+00:00"
+  "updated": "2026-12-05T18:11:55+00:00"
  },
  "366767140": {
   "destination": "ANACORTES",
@@ -426,7 +426,7 @@
   "imo": 0,
   "name": "KARLUK",
   "type": 30,
-  "updated": "2026-11-30T02:35:20+00:00"
+  "updated": "2026-12-05T18:11:31+00:00"
  },
  "367109000": {
   "destination": "ANACORTES",
@@ -491,7 +491,7 @@
   "imo": 8978485,
   "name": "NRC COLUMBIA",
   "type": 54,
-  "updated": "2026-11-29T20:56:55+00:00"
+  "updated": "2026-12-05T18:10:57+00:00"
  },
  "367144000": {
   "destination": "BELLINGHAM",
@@ -530,7 +530,7 @@
   "imo": 0,
   "name": "SAN JUAN ENTERPRISE",
   "type": 0,
-  "updated": "2026-11-27T08:06:50+00:00"
+  "updated": "2026-12-05T18:13:23+00:00"
  },
  "367347000": {
   "destination": "ANACORTES,WA",
@@ -660,7 +660,7 @@
   "imo": 0,
   "name": "SEA STAR 7",
   "type": 0,
-  "updated": "2026-12-01T20:00:07+00:00"
+  "updated": "2026-12-05T18:12:17+00:00"
  },
  "367573820": {
   "destination": "SEATTLE WA",
@@ -790,7 +790,7 @@
   "imo": 0,
   "name": "SEA BEAR",
   "type": 37,
-  "updated": "2026-12-05T01:17:02+00:00"
+  "updated": "2026-12-05T18:11:02+00:00"
  },
  "368004090": {
   "destination": "ANACORTES",
@@ -894,7 +894,7 @@
   "imo": 0,
   "name": "DAYBREAK",
   "type": 37,
-  "updated": "2026-12-03T18:06:12+00:00"
+  "updated": "2026-12-05T18:12:13+00:00"
  },
  "368240710": {
   "destination": "ANACORTES",
@@ -1079,7 +1079,7 @@
   "updated": "2026-12-05T01:15:53+00:00"
  },
  "477212800": {
-  "destination": "USANC>USCPO",
+  "destination": "USCPO>MXZRO",
   "dimension": {
    "A": 146,
    "B": 37,
@@ -1089,7 +1089,7 @@
   "imo": 9901415,
   "name": "ASPEN EXPRESS",
   "type": 80,
-  "updated": "2026-12-04T18:26:38+00:00"
+  "updated": "2026-12-05T18:13:48+00:00"
  },
  "477854600": {
   "destination": "US OTS",
