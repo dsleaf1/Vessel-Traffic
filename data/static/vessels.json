@@ -88,7 +88,7 @@
   "imo": 9920966,
   "name": "AURORA",
   "type": 52,
-  "updated": "2026-12-04T18:26:19+00:00"
+  "updated": "2026-12-05T09:14:20+00:00"
  },
  "338110000": {
   "destination": "USLGB",
@@ -192,7 +192,7 @@
   "imo": 9730878,
   "name": "CABO FUJI",
   "type": 80,
-  "updated": "2026-12-05T01:15:22+00:00"
+  "updated": "2026-12-05T09:15:13+00:00"
  },
  "366341000": {
   "destination": "US CLM",
@@ -545,6 +545,19 @@
   "type": 30,
   "updated": "2026-11-28T17:45:55+00:00"
  },
+ "367353080": {
+  "destination": "",
+  "dimension": {
+   "A": 147,
+   "B": 36,
+   "C": 11,
+   "D": 21
+  },
+  "imo": 9408126,
+  "name": "EMPIRE STATE",
+  "type": 80,
+  "updated": "2026-12-05T09:14:09+00:00"
+ },
  "367353090": {
   "destination": "PORT ANGELES, WA",
   "dimension": {
@@ -790,7 +803,7 @@
   "imo": 0,
   "name": "NORDLAND II",
   "type": 69,
-  "updated": "2026-12-04T18:26:42+00:00"
+  "updated": "2026-12-05T09:15:23+00:00"
  },
  "368013040": {
   "destination": "ELLIOTT BAY",
@@ -855,7 +868,7 @@
   "imo": 0,
   "name": "SAN JUAN CHARGER",
   "type": 0,
-  "updated": "2026-12-05T01:16:34+00:00"
+  "updated": "2026-12-05T09:16:33+00:00"
  },
  "368170760": {
   "destination": "AK",
@@ -1102,7 +1115,7 @@
   "imo": 9492361,
   "name": "PALANCA THUNDER",
   "type": 89,
-  "updated": "2026-12-03T18:07:50+00:00"
+  "updated": "2026-12-05T09:13:59+00:00"
  },
  "538006500": {
   "destination": "USFDT",
@@ -1180,7 +1193,7 @@
   "imo": 9412775,
   "name": "ST GEORGE",
   "type": 80,
-  "updated": "2026-12-05T01:15:06+00:00"
+  "updated": "2026-12-05T09:15:06+00:00"
  },
  "636024866": {
   "destination": "CHERRY POINT",
