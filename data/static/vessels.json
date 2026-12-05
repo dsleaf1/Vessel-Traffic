@@ -51,6 +51,19 @@
   "type": 52,
   "updated": "2026-11-29T03:41:00+00:00"
  },
+ "303547000": {
+  "destination": "PUGET SOUND OPS",
+  "dimension": {
+   "A": 16,
+   "B": 4,
+   "C": 3,
+   "D": 1
+  },
+  "imo": 0,
+  "name": "FALCON ARROW",
+  "type": 50,
+  "updated": "2026-12-05T01:16:12+00:00"
+ },
  "311001157": {
   "destination": "JPKWS>USFDT",
   "dimension": {
@@ -179,7 +192,7 @@
   "imo": 9730878,
   "name": "CABO FUJI",
   "type": 80,
-  "updated": "2026-12-02T16:03:19+00:00"
+  "updated": "2026-12-05T01:15:22+00:00"
  },
  "366341000": {
   "destination": "US CLM",
@@ -205,7 +218,7 @@
   "imo": 7308322,
   "name": "WESTWARD",
   "type": 30,
-  "updated": "2026-11-29T12:41:04+00:00"
+  "updated": "2026-12-05T01:17:11+00:00"
  },
  "366695810": {
   "destination": "LOCAL SHIFTS",
@@ -569,7 +582,7 @@
   "imo": 9032953,
   "name": "WESTERN NAVIGATOR",
   "type": 52,
-  "updated": "2026-12-04T09:40:47+00:00"
+  "updated": "2026-12-05T01:16:48+00:00"
  },
  "367389230": {
   "destination": "THE OTHER SIDE",
@@ -582,7 +595,7 @@
   "imo": 0,
   "name": "GUEMES",
   "type": 60,
-  "updated": "2026-12-02T16:02:43+00:00"
+  "updated": "2026-12-05T01:14:47+00:00"
  },
  "367420850": {
   "destination": "ANACORTES MARINA",
@@ -608,7 +621,7 @@
   "imo": 0,
   "name": "ZEALOT",
   "type": 30,
-  "updated": "2026-12-02T16:03:00+00:00"
+  "updated": "2026-12-05T01:15:04+00:00"
  },
  "367463310": {
   "destination": "ANACORTES",
@@ -660,7 +673,7 @@
   "imo": 0,
   "name": "HENRY ISLAND",
   "type": 70,
-  "updated": "2026-12-01T02:45:14+00:00"
+  "updated": "2026-12-05T01:15:38+00:00"
  },
  "367677130": {
   "destination": "PORT ANGELES",
@@ -725,7 +738,7 @@
   "imo": 9838333,
   "name": "AMER CONSTELLATION",
   "type": 60,
-  "updated": "2026-12-02T16:04:02+00:00"
+  "updated": "2026-12-05T01:16:04+00:00"
  },
  "367765000": {
   "destination": "BELLINGHAM",
@@ -738,7 +751,7 @@
   "imo": 0,
   "name": "ZENITH",
   "type": 30,
-  "updated": "2026-12-04T09:40:18+00:00"
+  "updated": "2026-12-05T01:16:17+00:00"
  },
  "367771000": {
   "destination": "WILLIAM PT",
@@ -764,7 +777,7 @@
   "imo": 0,
   "name": "SEA BEAR",
   "type": 37,
-  "updated": "2026-11-29T12:40:58+00:00"
+  "updated": "2026-12-05T01:17:02+00:00"
  },
  "368004090": {
   "destination": "ANACORTES",
@@ -842,7 +855,7 @@
   "imo": 0,
   "name": "SAN JUAN CHARGER",
   "type": 0,
-  "updated": "2026-12-04T09:40:43+00:00"
+  "updated": "2026-12-05T01:16:34+00:00"
  },
  "368170760": {
   "destination": "AK",
@@ -972,7 +985,7 @@
   "imo": 7809455,
   "name": "PATRICIA_LEE",
   "type": 30,
-  "updated": "2026-12-04T09:41:42+00:00"
+  "updated": "2026-12-05T01:15:43+00:00"
  },
  "369037000": {
   "destination": "ANACORTES, WA",
@@ -1050,7 +1063,7 @@
   "imo": 9271119,
   "name": "COASTAL RELIANCE",
   "type": 89,
-  "updated": "2026-12-04T09:39:53+00:00"
+  "updated": "2026-12-05T01:15:53+00:00"
  },
  "477212800": {
   "destination": "USANC>USCPO",
@@ -1167,7 +1180,7 @@
   "imo": 9412775,
   "name": "ST GEORGE",
   "type": 80,
-  "updated": "2026-12-04T18:27:06+00:00"
+  "updated": "2026-12-05T01:15:06+00:00"
  },
  "636024866": {
   "destination": "CHERRY POINT",
