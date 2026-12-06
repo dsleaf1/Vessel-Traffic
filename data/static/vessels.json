@@ -205,7 +205,7 @@
   "imo": 9730878,
   "name": "CABO FUJI",
   "type": 80,
-  "updated": "2026-12-05T09:15:13+00:00"
+  "updated": "2026-12-06T07:51:13+00:00"
  },
  "366341000": {
   "destination": "US CLM",
@@ -491,7 +491,7 @@
   "imo": 0,
   "name": "CRANE",
   "type": 30,
-  "updated": "2026-12-04T18:26:07+00:00"
+  "updated": "2026-12-06T07:50:09+00:00"
  },
  "367124390": {
   "destination": "NEPUNE BEACH",
@@ -569,7 +569,7 @@
   "imo": 9408126,
   "name": "EMPIRE STATE",
   "type": 80,
-  "updated": "2026-12-05T09:14:09+00:00"
+  "updated": "2026-12-06T07:50:03+00:00"
  },
  "367353090": {
   "destination": "PORT ANGELES, WA",
@@ -621,7 +621,7 @@
   "imo": 0,
   "name": "GUEMES",
   "type": 60,
-  "updated": "2026-12-05T01:14:47+00:00"
+  "updated": "2026-12-06T07:50:51+00:00"
  },
  "367420850": {
   "destination": "ANACORTES MARINA",
@@ -647,7 +647,7 @@
   "imo": 0,
   "name": "ZEALOT",
   "type": 30,
-  "updated": "2026-12-05T01:15:04+00:00"
+  "updated": "2026-12-06T07:51:00+00:00"
  },
  "367463310": {
   "destination": "ANACORTES",
@@ -699,7 +699,7 @@
   "imo": 0,
   "name": "HENRY ISLAND",
   "type": 70,
-  "updated": "2026-12-05T01:15:38+00:00"
+  "updated": "2026-12-06T07:51:41+00:00"
  },
  "367677130": {
   "destination": "PORT ANGELES",
@@ -777,7 +777,7 @@
   "imo": 0,
   "name": "ZENITH",
   "type": 30,
-  "updated": "2026-12-06T00:16:29+00:00"
+  "updated": "2026-12-06T07:52:19+00:00"
  },
  "367771000": {
   "destination": "WILLIAM PT",
@@ -972,7 +972,7 @@
   "imo": 0,
   "name": "DUTCHMAN",
   "type": 30,
-  "updated": "2026-12-01T20:01:20+00:00"
+  "updated": "2026-12-06T07:50:30+00:00"
  },
  "368414830": {
   "destination": "BELLINGHAM",
@@ -1025,6 +1025,19 @@
   "name": "TEXAS",
   "type": 80,
   "updated": "2026-11-22T17:43:52+00:00"
+ },
+ "369042000": {
+  "destination": "CHERRY PT, WA",
+  "dimension": {
+   "A": 148,
+   "B": 35,
+   "C": 7,
+   "D": 25
+  },
+  "imo": 9759898,
+  "name": "AMERICAN FREEDOM",
+  "type": 80,
+  "updated": "2026-12-06T07:51:11+00:00"
  },
  "369202000": {
   "destination": "ANACORTES, WA",
@@ -1089,7 +1102,7 @@
   "imo": 9271119,
   "name": "COASTAL RELIANCE",
   "type": 89,
-  "updated": "2026-12-06T00:15:59+00:00"
+  "updated": "2026-12-06T07:51:54+00:00"
  },
  "477212800": {
   "destination": "USCPO>MXZRO",
@@ -1128,7 +1141,7 @@
   "imo": 9492361,
   "name": "PALANCA THUNDER",
   "type": 89,
-  "updated": "2026-12-05T09:13:59+00:00"
+  "updated": "2026-12-06T07:52:22+00:00"
  },
  "538006500": {
   "destination": "USFDT",
@@ -1206,7 +1219,7 @@
   "imo": 9412775,
   "name": "ST GEORGE",
   "type": 80,
-  "updated": "2026-12-05T09:15:06+00:00"
+  "updated": "2026-12-06T07:51:07+00:00"
  },
  "636024866": {
   "destination": "CHERRY POINT",
