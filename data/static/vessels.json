@@ -77,6 +77,19 @@
   "type": 80,
   "updated": "2026-11-22T02:15:28+00:00"
  },
+ "316022038": {
+  "destination": "FRASER RIVER",
+  "dimension": {
+   "A": 3,
+   "B": 12,
+   "C": 5,
+   "D": 1
+  },
+  "imo": 0,
+  "name": "OCEAN GORDON",
+  "type": 52,
+  "updated": "2026-12-06T00:16:57+00:00"
+ },
  "338066000": {
   "destination": "ANACORTES,WA",
   "dimension": {
@@ -218,7 +231,7 @@
   "imo": 7308322,
   "name": "WESTWARD",
   "type": 30,
-  "updated": "2026-12-05T18:11:12+00:00"
+  "updated": "2026-12-06T00:17:11+00:00"
  },
  "366695810": {
   "destination": "LOCAL SHIFTS",
@@ -400,7 +413,7 @@
   "imo": 8971877,
   "name": "MARSHALL FOSS",
   "type": 31,
-  "updated": "2026-12-04T09:40:37+00:00"
+  "updated": "2026-12-06T00:18:42+00:00"
  },
  "367006570": {
   "destination": "ANACORTES, WA",
@@ -426,7 +439,7 @@
   "imo": 0,
   "name": "KARLUK",
   "type": 30,
-  "updated": "2026-12-05T18:11:31+00:00"
+  "updated": "2026-12-06T00:17:32+00:00"
  },
  "367109000": {
   "destination": "ANACORTES",
@@ -595,7 +608,7 @@
   "imo": 9032953,
   "name": "WESTERN NAVIGATOR",
   "type": 52,
-  "updated": "2026-12-05T01:16:48+00:00"
+  "updated": "2026-12-06T00:16:48+00:00"
  },
  "367389230": {
   "destination": "THE OTHER SIDE",
@@ -764,7 +777,7 @@
   "imo": 0,
   "name": "ZENITH",
   "type": 30,
-  "updated": "2026-12-05T01:16:17+00:00"
+  "updated": "2026-12-06T00:16:29+00:00"
  },
  "367771000": {
   "destination": "WILLIAM PT",
@@ -803,7 +816,7 @@
   "imo": 0,
   "name": "NORDLAND II",
   "type": 69,
-  "updated": "2026-12-05T09:15:23+00:00"
+  "updated": "2026-12-06T00:16:05+00:00"
  },
  "368013040": {
   "destination": "ELLIOTT BAY",
@@ -868,7 +881,7 @@
   "imo": 0,
   "name": "SAN JUAN CHARGER",
   "type": 0,
-  "updated": "2026-12-05T09:16:33+00:00"
+  "updated": "2026-12-06T00:16:35+00:00"
  },
  "368170760": {
   "destination": "AK",
@@ -881,7 +894,7 @@
   "imo": 0,
   "name": "GALLIVANT",
   "type": 37,
-  "updated": "2026-12-04T09:41:18+00:00"
+  "updated": "2026-12-06T00:17:23+00:00"
  },
  "368199130": {
   "destination": "ANACORTES",
@@ -894,7 +907,7 @@
   "imo": 0,
   "name": "DAYBREAK",
   "type": 37,
-  "updated": "2026-12-05T18:12:13+00:00"
+  "updated": "2026-12-06T00:18:14+00:00"
  },
  "368240710": {
   "destination": "ANACORTES",
@@ -1076,7 +1089,7 @@
   "imo": 9271119,
   "name": "COASTAL RELIANCE",
   "type": 89,
-  "updated": "2026-12-05T01:15:53+00:00"
+  "updated": "2026-12-06T00:15:59+00:00"
  },
  "477212800": {
   "destination": "USCPO>MXZRO",
