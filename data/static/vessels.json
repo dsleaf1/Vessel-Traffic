@@ -88,7 +88,7 @@
   "imo": 0,
   "name": "BALLANTYNE STRAITS",
   "type": 90,
-  "updated": "2026-12-06T16:40:38+00:00"
+  "updated": "2026-12-06T22:58:36+00:00"
  },
  "316022038": {
   "destination": "FRASER RIVER",
@@ -338,7 +338,7 @@
   "updated": "2026-11-23T03:36:27+00:00"
  },
  "366887970": {
-  "destination": "US^0U5P>0U5Q",
+  "destination": "US^0U5Q>?? ???",
   "dimension": {
    "A": 20,
    "B": 21,
@@ -348,7 +348,7 @@
   "imo": 9139828,
   "name": "PROTECTOR",
   "type": 52,
-  "updated": "2026-11-30T12:22:58+00:00"
+  "updated": "2026-12-06T22:59:32+00:00"
  },
  "366919770": {
   "destination": "ANACORTES",
@@ -375,6 +375,19 @@
   "name": "NEREID",
   "type": 37,
   "updated": "2026-11-22T17:42:06+00:00"
+ },
+ "366973710": {
+  "destination": "PUGET SOUND OPS",
+  "dimension": {
+   "A": 3,
+   "B": 10,
+   "C": 2,
+   "D": 2
+  },
+  "imo": 0,
+  "name": "CHEYENNE ARROW",
+  "type": 53,
+  "updated": "2026-12-06T22:58:24+00:00"
  },
  "366973730": {
   "destination": "PUGET SOUND OPS",
@@ -517,7 +530,7 @@
   "imo": 8978485,
   "name": "NRC COLUMBIA",
   "type": 54,
-  "updated": "2026-12-05T18:10:57+00:00"
+  "updated": "2026-12-06T22:58:57+00:00"
  },
  "367144000": {
   "destination": "BELLINGHAM",
@@ -712,7 +725,7 @@
   "imo": 0,
   "name": "HENRY ISLAND",
   "type": 70,
-  "updated": "2026-12-06T07:51:41+00:00"
+  "updated": "2026-12-06T22:57:42+00:00"
  },
  "367677130": {
   "destination": "PORT ANGELES",
@@ -816,7 +829,7 @@
   "imo": 0,
   "name": "SEA BEAR",
   "type": 37,
-  "updated": "2026-12-05T18:11:02+00:00"
+  "updated": "2026-12-06T22:59:03+00:00"
  },
  "368004090": {
   "destination": "ANACORTES",
@@ -933,7 +946,7 @@
   "imo": 0,
   "name": "DIVERTIMENTO",
   "type": 37,
-  "updated": "2026-11-30T02:35:13+00:00"
+  "updated": "2026-12-06T22:59:17+00:00"
  },
  "368282930": {
   "destination": "ANACORTES",
@@ -1050,7 +1063,7 @@
   "imo": 9759898,
   "name": "AMERICAN FREEDOM",
   "type": 80,
-  "updated": "2026-12-06T07:51:11+00:00"
+  "updated": "2026-12-06T22:57:14+00:00"
  },
  "369202000": {
   "destination": "ANACORTES, WA",
@@ -1115,7 +1128,7 @@
   "imo": 9271119,
   "name": "COASTAL RELIANCE",
   "type": 89,
-  "updated": "2026-12-06T16:39:59+00:00"
+  "updated": "2026-12-06T22:57:54+00:00"
  },
  "477212800": {
   "destination": "USCPO>MXZRO",
@@ -1154,7 +1167,7 @@
   "imo": 9492361,
   "name": "PALANCA THUNDER",
   "type": 89,
-  "updated": "2026-12-06T16:40:22+00:00"
+  "updated": "2026-12-06T22:58:23+00:00"
  },
  "538006500": {
   "destination": "USFDT",
