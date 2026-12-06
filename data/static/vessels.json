@@ -77,6 +77,19 @@
   "type": 80,
   "updated": "2026-11-22T02:15:28+00:00"
  },
+ "316005605": {
+  "destination": "LOCAL-TOWING",
+  "dimension": {
+   "A": 7,
+   "B": 16,
+   "C": 4,
+   "D": 3
+  },
+  "imo": 0,
+  "name": "BALLANTYNE STRAITS",
+  "type": 90,
+  "updated": "2026-12-06T16:40:38+00:00"
+ },
  "316022038": {
   "destination": "FRASER RIVER",
   "dimension": {
@@ -231,7 +244,7 @@
   "imo": 7308322,
   "name": "WESTWARD",
   "type": 30,
-  "updated": "2026-12-06T00:17:11+00:00"
+  "updated": "2026-12-06T16:41:19+00:00"
  },
  "366695810": {
   "destination": "LOCAL SHIFTS",
@@ -660,7 +673,7 @@
   "imo": 0,
   "name": "ZORRO",
   "type": 37,
-  "updated": "2026-12-02T16:05:42+00:00"
+  "updated": "2026-12-06T16:41:50+00:00"
  },
  "367499470": {
   "destination": "ANACORTES",
@@ -777,7 +790,7 @@
   "imo": 0,
   "name": "ZENITH",
   "type": 30,
-  "updated": "2026-12-06T07:52:19+00:00"
+  "updated": "2026-12-06T16:40:29+00:00"
  },
  "367771000": {
   "destination": "WILLIAM PT",
@@ -894,7 +907,7 @@
   "imo": 0,
   "name": "GALLIVANT",
   "type": 37,
-  "updated": "2026-12-06T00:17:23+00:00"
+  "updated": "2026-12-06T16:41:23+00:00"
  },
  "368199130": {
   "destination": "ANACORTES",
@@ -1102,7 +1115,7 @@
   "imo": 9271119,
   "name": "COASTAL RELIANCE",
   "type": 89,
-  "updated": "2026-12-06T07:51:54+00:00"
+  "updated": "2026-12-06T16:39:59+00:00"
  },
  "477212800": {
   "destination": "USCPO>MXZRO",
@@ -1141,7 +1154,7 @@
   "imo": 9492361,
   "name": "PALANCA THUNDER",
   "type": 89,
-  "updated": "2026-12-06T07:52:22+00:00"
+  "updated": "2026-12-06T16:40:22+00:00"
  },
  "538006500": {
   "destination": "USFDT",
