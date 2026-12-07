@@ -296,7 +296,7 @@
   "imo": 9070266,
   "name": "GARTH FOSS",
   "type": 31,
-  "updated": "2026-12-03T18:06:47+00:00"
+  "updated": "2026-12-07T04:09:42+00:00"
  },
  "366767150": {
   "destination": "FERNDALE",
@@ -322,7 +322,7 @@
   "imo": 8835360,
   "name": "WSF YAKIMA",
   "type": 0,
-  "updated": "2026-11-29T03:40:24+00:00"
+  "updated": "2026-12-07T04:10:23+00:00"
  },
  "366773090": {
   "destination": "",
@@ -725,7 +725,7 @@
   "imo": 0,
   "name": "HENRY ISLAND",
   "type": 70,
-  "updated": "2026-12-06T22:57:42+00:00"
+  "updated": "2026-12-07T04:09:43+00:00"
  },
  "367677130": {
   "destination": "PORT ANGELES",
@@ -806,7 +806,7 @@
   "updated": "2026-12-06T16:40:29+00:00"
  },
  "367771000": {
-  "destination": "WILLIAM PT",
+  "destination": "ANACORTES",
   "dimension": {
    "A": 185,
    "B": 25,
@@ -816,7 +816,7 @@
   "imo": 9542594,
   "name": "INNOVATION",
   "type": 89,
-  "updated": "2026-12-04T18:24:30+00:00"
+  "updated": "2026-12-07T04:09:04+00:00"
  },
  "367786240": {
   "destination": "ANACORTES",
@@ -907,7 +907,7 @@
   "imo": 0,
   "name": "SAN JUAN CHARGER",
   "type": 0,
-  "updated": "2026-12-06T00:16:35+00:00"
+  "updated": "2026-12-07T04:10:37+00:00"
  },
  "368170760": {
   "destination": "AK",
@@ -946,7 +946,7 @@
   "imo": 0,
   "name": "DIVERTIMENTO",
   "type": 37,
-  "updated": "2026-12-06T22:59:17+00:00"
+  "updated": "2026-12-07T04:11:16+00:00"
  },
  "368282930": {
   "destination": "ANACORTES",
