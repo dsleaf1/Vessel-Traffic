@@ -10,7 +10,7 @@
   "imo": 9683386,
   "name": "TORM DEBORAH",
   "type": 80,
-  "updated": "2026-12-08T04:33:02+00:00"
+  "updated": "2026-12-08T15:57:02+00:00"
  },
  "231501273": {
   "destination": "",
@@ -168,6 +168,19 @@
   "type": 80,
   "updated": "2026-11-23T03:38:10+00:00"
  },
+ "338158000": {
+  "destination": "PORT ANGELES, WA",
+  "dimension": {
+   "A": 148,
+   "B": 35,
+   "C": 10,
+   "D": 22
+  },
+  "imo": 9704805,
+  "name": "WEST VIRGINIA",
+  "type": 80,
+  "updated": "2026-12-08T15:57:48+00:00"
+ },
  "338221000": {
   "destination": "SAN FRANCISCO",
   "dimension": {
@@ -272,6 +285,19 @@
   "type": 89,
   "updated": "2026-12-02T16:03:55+00:00"
  },
+ "366648910": {
+  "destination": "PORT TENDER",
+  "dimension": {
+   "A": 15,
+   "B": 5,
+   "C": 2,
+   "D": 3
+  },
+  "imo": 0,
+  "name": "STRAIT ARROW",
+  "type": 99,
+  "updated": "2026-12-08T15:57:50+00:00"
+ },
  "366688750": {
   "destination": "EGEGIK",
   "dimension": {
@@ -335,7 +361,7 @@
   "imo": 9070266,
   "name": "GARTH FOSS",
   "type": 31,
-  "updated": "2026-12-07T04:09:42+00:00"
+  "updated": "2026-12-08T15:55:24+00:00"
  },
  "366767150": {
   "destination": "FERNDALE",
@@ -353,15 +379,15 @@
  "366772750": {
   "destination": "",
   "dimension": {
-   "A": 19,
-   "B": 97,
-   "C": 11,
-   "D": 11
+   "A": 21,
+   "B": 95,
+   "C": 9,
+   "D": 13
   },
   "imo": 8835360,
   "name": "WSF YAKIMA",
-  "type": 0,
-  "updated": "2026-12-07T04:10:23+00:00"
+  "type": 60,
+  "updated": "2026-12-08T15:55:24+00:00"
  },
  "366773090": {
   "destination": "",
@@ -455,7 +481,7 @@
   "updated": "2026-11-23T03:38:09+00:00"
  },
  "366978710": {
-  "destination": "ANACORTES ANCHORAGE",
+  "destination": "FERNDALE",
   "dimension": {
    "A": 15,
    "B": 18,
@@ -465,7 +491,7 @@
   "imo": 9125750,
   "name": "GYRFALCON",
   "type": 22,
-  "updated": "2026-12-08T04:32:25+00:00"
+  "updated": "2026-12-08T15:56:25+00:00"
  },
  "366982320": {
   "destination": "ANACORTES",
@@ -556,7 +582,7 @@
   "imo": 0,
   "name": "CRANE",
   "type": 30,
-  "updated": "2026-12-06T07:50:09+00:00"
+  "updated": "2026-12-08T15:56:07+00:00"
  },
  "367124390": {
   "destination": "NEPUNE BEACH",
@@ -764,7 +790,7 @@
   "imo": 0,
   "name": "HENRY ISLAND",
   "type": 70,
-  "updated": "2026-12-07T15:21:44+00:00"
+  "updated": "2026-12-08T15:57:47+00:00"
  },
  "367677130": {
   "destination": "PORT ANGELES",
@@ -855,7 +881,7 @@
   "imo": 9542594,
   "name": "INNOVATION",
   "type": 89,
-  "updated": "2026-12-07T15:21:06+00:00"
+  "updated": "2026-12-08T15:57:09+00:00"
  },
  "367786240": {
   "destination": "ANACORTES",
@@ -1168,6 +1194,19 @@
   "name": "ISLAND_EXPLORER 5",
   "type": 65,
   "updated": "2026-11-28T23:00:59+00:00"
+ },
+ "369272000": {
+  "destination": "USOTS",
+  "dimension": {
+   "A": 221,
+   "B": 52,
+   "C": 23,
+   "D": 23
+  },
+  "imo": 9206114,
+  "name": "POLAR DISCOVERY",
+  "type": 80,
+  "updated": "2026-12-08T15:55:35+00:00"
  },
  "369514000": {
   "destination": "SEATTLE",
