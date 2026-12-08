@@ -1,4 +1,30 @@
 {
+ "219643000": {
+  "destination": "ANACORTES,WA",
+  "dimension": {
+   "A": 148,
+   "B": 35,
+   "C": 24,
+   "D": 8
+  },
+  "imo": 9683386,
+  "name": "TORM DEBORAH",
+  "type": 80,
+  "updated": "2026-12-08T04:33:02+00:00"
+ },
+ "231501273": {
+  "destination": "",
+  "dimension": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0
+  },
+  "imo": 0,
+  "name": "SANDEMARINE-86%",
+  "type": 0,
+  "updated": "2026-12-08T04:31:03+00:00"
+ },
  "251310626": {
   "destination": "",
   "dimension": {
@@ -283,7 +309,7 @@
   "imo": 7808140,
   "name": "WSF CHELAN",
   "type": 60,
-  "updated": "2026-12-01T20:00:35+00:00"
+  "updated": "2026-12-08T04:30:42+00:00"
  },
  "366710820": {
   "destination": "WSF TERMINAL",
@@ -413,7 +439,7 @@
   "imo": 0,
   "name": "SIOUX ARROW",
   "type": 53,
-  "updated": "2026-11-29T20:57:54+00:00"
+  "updated": "2026-12-08T04:32:00+00:00"
  },
  "366975190": {
   "destination": "ANACORTES",
@@ -439,7 +465,7 @@
   "imo": 9125750,
   "name": "GYRFALCON",
   "type": 22,
-  "updated": "2026-12-07T15:20:25+00:00"
+  "updated": "2026-12-08T04:32:25+00:00"
  },
  "366982320": {
   "destination": "ANACORTES",
@@ -452,7 +478,7 @@
   "imo": 8971877,
   "name": "MARSHALL FOSS",
   "type": 31,
-  "updated": "2026-12-07T15:19:34+00:00"
+  "updated": "2026-12-08T04:31:42+00:00"
  },
  "367006570": {
   "destination": "ANACORTES, WA",
@@ -559,7 +585,7 @@
   "updated": "2026-12-04T18:26:24+00:00"
  },
  "367301480": {
-  "destination": "XX XXX>?? ???",
+  "destination": "XX XXX>US^0U5Q",
   "dimension": {
    "A": 15,
    "B": 15,
@@ -569,7 +595,7 @@
   "imo": 9409924,
   "name": "VALOR",
   "type": 52,
-  "updated": "2026-12-04T18:26:30+00:00"
+  "updated": "2026-12-08T04:30:41+00:00"
  },
  "367313160": {
   "destination": "ANACORTES",
@@ -582,7 +608,7 @@
   "imo": 0,
   "name": "SAN JUAN ENTERPRISE",
   "type": 0,
-  "updated": "2026-12-05T18:13:23+00:00"
+  "updated": "2026-12-08T04:31:29+00:00"
  },
  "367347000": {
   "destination": "ANACORTES,WA",
@@ -660,7 +686,7 @@
   "imo": 0,
   "name": "GUEMES",
   "type": 60,
-  "updated": "2026-12-07T15:20:52+00:00"
+  "updated": "2026-12-08T04:32:53+00:00"
  },
  "367420850": {
   "destination": "ANACORTES MARINA",
@@ -686,7 +712,7 @@
   "imo": 0,
   "name": "ZEALOT",
   "type": 30,
-  "updated": "2026-12-07T15:21:09+00:00"
+  "updated": "2026-12-08T04:33:09+00:00"
  },
  "367463310": {
   "destination": "ANACORTES",
@@ -855,7 +881,7 @@
   "imo": 0,
   "name": "NORDLAND II",
   "type": 69,
-  "updated": "2026-12-06T00:16:05+00:00"
+  "updated": "2026-12-08T04:32:03+00:00"
  },
  "368013040": {
   "destination": "ELLIOTT BAY",
@@ -1091,6 +1117,19 @@
   "type": 80,
   "updated": "2026-12-07T15:21:10+00:00"
  },
+ "369080000": {
+  "destination": "ANACORTES",
+  "dimension": {
+   "A": 15,
+   "B": 16,
+   "C": 5,
+   "D": 6
+  },
+  "imo": 9795933,
+  "name": "HUDSON",
+  "type": 31,
+  "updated": "2026-12-08T04:33:10+00:00"
+ },
  "369202000": {
   "destination": "ANACORTES, WA",
   "dimension": {
@@ -1114,8 +1153,8 @@
   },
   "imo": 9272060,
   "name": "OCEAN GUARDIAN",
-  "type": 98,
-  "updated": "2026-12-07T15:19:12+00:00"
+  "type": 0,
+  "updated": "2026-12-08T04:31:12+00:00"
  },
  "369264000": {
   "destination": "LOCAL",
@@ -1271,7 +1310,7 @@
   "imo": 9412775,
   "name": "ST GEORGE",
   "type": 80,
-  "updated": "2026-12-06T07:51:07+00:00"
+  "updated": "2026-12-08T04:33:06+00:00"
  },
  "636024866": {
   "destination": "CHERRY POINT",
