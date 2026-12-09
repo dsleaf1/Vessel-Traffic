@@ -1,13 +1,13 @@
 {
  "connection_problems": [],
  "error": null,
- "last_run_utc": "2026-12-08T15:54:41Z",
+ "last_run_utc": "2026-12-09T01:43:09Z",
  "listen_seconds": 180,
- "messages": 56,
- "rows_saved": 17,
+ "messages": 54,
+ "rows_saved": 13,
  "vessels": {
-  "drop": 18,
-  "keep": 5,
+  "drop": 20,
+  "keep": 2,
   "unknown": 11
  }
 }
