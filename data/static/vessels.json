@@ -309,7 +309,7 @@
   "imo": 7308322,
   "name": "WESTWARD",
   "type": 30,
-  "updated": "2026-12-09T13:47:21+00:00"
+  "updated": "2026-12-10T20:23:23+00:00"
  },
  "366695810": {
   "destination": "LOCAL SHIFTS",
@@ -349,6 +349,19 @@
   "name": "WSF SEALTH",
   "type": 60,
   "updated": "2026-12-05T18:11:55+00:00"
+ },
+ "366761830": {
+  "destination": "ANACORTES, WA",
+  "dimension": {
+   "A": 5,
+   "B": 48,
+   "C": 6,
+   "D": 6
+  },
+  "imo": 7802536,
+  "name": "U.S. INTREPID",
+  "type": 30,
+  "updated": "2026-12-10T20:23:54+00:00"
  },
  "366767140": {
   "destination": "ANACORTES",
@@ -634,7 +647,7 @@
   "imo": 0,
   "name": "SAN JUAN ENTERPRISE",
   "type": 0,
-  "updated": "2026-12-09T01:45:14+00:00"
+  "updated": "2026-12-10T20:23:47+00:00"
  },
  "367347000": {
   "destination": "ANACORTES,WA",
@@ -738,7 +751,7 @@
   "imo": 0,
   "name": "ZEALOT",
   "type": 30,
-  "updated": "2026-12-09T13:45:09+00:00"
+  "updated": "2026-12-10T20:21:09+00:00"
  },
  "367463310": {
   "destination": "ANACORTES",
@@ -881,7 +894,7 @@
   "imo": 0,
   "name": "ZENITH",
   "type": 30,
-  "updated": "2026-12-06T16:40:29+00:00"
+  "updated": "2026-12-10T20:22:30+00:00"
  },
  "367771000": {
   "destination": "ANACORTES",
@@ -907,7 +920,7 @@
   "imo": 0,
   "name": "SEA BEAR",
   "type": 37,
-  "updated": "2026-12-06T22:59:03+00:00"
+  "updated": "2026-12-10T20:23:06+00:00"
  },
  "368004090": {
   "destination": "ANACORTES",
@@ -1298,6 +1311,19 @@
   "name": "NAKHAL SILVER",
   "type": 80,
   "updated": "2026-11-29T03:40:44+00:00"
+ },
+ "538011987": {
+  "destination": "CHERRY PT.WA.USA",
+  "dimension": {
+   "A": 152,
+   "B": 31,
+   "C": 24,
+   "D": 8
+  },
+  "imo": 1043085,
+  "name": "DELOS T",
+  "type": 80,
+  "updated": "2026-12-10T20:23:58+00:00"
  },
  "563080300": {
   "destination": "CAVAN",
