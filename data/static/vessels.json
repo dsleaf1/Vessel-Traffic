@@ -51,6 +51,19 @@
   "type": 0,
   "updated": "2026-11-22T17:43:10+00:00"
  },
+ "262503075": {
+  "destination": "",
+  "dimension": {
+   "A": 5,
+   "B": 5,
+   "C": 5,
+   "D": 5
+  },
+  "imo": 0,
+  "name": "BUOY 2-93%",
+  "type": 0,
+  "updated": "2026-12-11T10:35:00+00:00"
+ },
  "303031000": {
   "destination": "OTS",
   "dimension": {
@@ -392,15 +405,15 @@
  "366772750": {
   "destination": "",
   "dimension": {
-   "A": 21,
-   "B": 95,
-   "C": 9,
-   "D": 13
+   "A": 19,
+   "B": 97,
+   "C": 11,
+   "D": 11
   },
   "imo": 8835360,
   "name": "WSF YAKIMA",
-  "type": 60,
-  "updated": "2026-12-08T15:55:24+00:00"
+  "type": 0,
+  "updated": "2026-12-11T10:34:26+00:00"
  },
  "366773090": {
   "destination": "",
@@ -517,7 +530,7 @@
   "imo": 8971877,
   "name": "MARSHALL FOSS",
   "type": 31,
-  "updated": "2026-12-08T04:31:42+00:00"
+  "updated": "2026-12-11T10:34:47+00:00"
  },
  "367006570": {
   "destination": "ANACORTES, WA",
@@ -546,7 +559,7 @@
   "updated": "2026-12-06T00:17:32+00:00"
  },
  "367109000": {
-  "destination": "ANACORTES",
+  "destination": "PORT ANGELES WA",
   "dimension": {
    "A": 149,
    "B": 34,
@@ -556,7 +569,7 @@
   "imo": 9351062,
   "name": "OVERSEAS HOUSTON",
   "type": 80,
-  "updated": "2026-12-01T02:45:48+00:00"
+  "updated": "2026-12-11T10:33:04+00:00"
  },
  "367115000": {
   "destination": "",
@@ -725,7 +738,7 @@
   "imo": 0,
   "name": "GUEMES",
   "type": 60,
-  "updated": "2026-12-10T04:44:59+00:00"
+  "updated": "2026-12-11T10:33:00+00:00"
  },
  "367420850": {
   "destination": "ANACORTES MARINA",
@@ -751,7 +764,7 @@
   "imo": 0,
   "name": "ZEALOT",
   "type": 30,
-  "updated": "2026-12-10T20:21:09+00:00"
+  "updated": "2026-12-11T10:33:09+00:00"
  },
  "367463310": {
   "destination": "ANACORTES",
@@ -894,7 +907,7 @@
   "imo": 0,
   "name": "ZENITH",
   "type": 30,
-  "updated": "2026-12-10T20:22:30+00:00"
+  "updated": "2026-12-11T10:34:29+00:00"
  },
  "367771000": {
   "destination": "ANACORTES",
@@ -907,7 +920,7 @@
   "imo": 9542594,
   "name": "INNOVATION",
   "type": 89,
-  "updated": "2026-12-09T01:45:09+00:00"
+  "updated": "2026-12-11T10:32:59+00:00"
  },
  "367786240": {
   "destination": "ANACORTES",
@@ -920,7 +933,7 @@
   "imo": 0,
   "name": "SEA BEAR",
   "type": 37,
-  "updated": "2026-12-10T20:23:06+00:00"
+  "updated": "2026-12-11T10:35:06+00:00"
  },
  "368004090": {
   "destination": "ANACORTES",
@@ -933,7 +946,7 @@
   "imo": 0,
   "name": "NORDLAND II",
   "type": 69,
-  "updated": "2026-12-09T01:46:04+00:00"
+  "updated": "2026-12-11T10:32:35+00:00"
  },
  "368013040": {
   "destination": "ELLIOTT BAY",
