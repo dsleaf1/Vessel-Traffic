@@ -1,5 +1,7 @@
 # Vessel-Traffic
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=salish-sea-large-ships)
+
 Predicts large-vessel traffic for kayakers crossing shipping lanes in the Salish Sea, starting with Rosario Strait.
 
 **Planning aid only, not for navigation.** Some vessels don't broadcast AIS, ships can leave docks or anchorages without warning, and coverage has gaps. Keep a visual watch.
