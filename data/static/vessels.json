@@ -51,6 +51,19 @@
   "type": 0,
   "updated": "2026-11-22T17:43:10+00:00"
  },
+ "262502417": {
+  "destination": "",
+  "dimension": {
+   "A": 5,
+   "B": 5,
+   "C": 5,
+   "D": 5
+  },
+  "imo": 0,
+  "name": "BUOY 1-95%",
+  "type": 0,
+  "updated": "2026-12-12T19:00:31+00:00"
+ },
  "262503075": {
   "destination": "",
   "dimension": {
@@ -322,7 +335,7 @@
   "imo": 7308322,
   "name": "WESTWARD",
   "type": 30,
-  "updated": "2026-12-10T20:23:23+00:00"
+  "updated": "2026-12-12T18:59:36+00:00"
  },
  "366695810": {
   "destination": "LOCAL SHIFTS",
@@ -374,7 +387,7 @@
   "imo": 7802536,
   "name": "U.S. INTREPID",
   "type": 30,
-  "updated": "2026-12-10T20:23:54+00:00"
+  "updated": "2026-12-12T18:59:54+00:00"
  },
  "366767140": {
   "destination": "ANACORTES",
@@ -491,7 +504,7 @@
   "imo": 0,
   "name": "SIOUX ARROW",
   "type": 53,
-  "updated": "2026-12-08T04:32:00+00:00"
+  "updated": "2026-12-12T19:00:20+00:00"
  },
  "366975190": {
   "destination": "ANACORTES",
@@ -504,7 +517,7 @@
   "imo": 0,
   "name": "ROSARIO",
   "type": 31,
-  "updated": "2026-11-23T03:38:09+00:00"
+  "updated": "2026-12-12T19:00:22+00:00"
  },
  "366978710": {
   "destination": "US^0UNV>?? ???",
@@ -556,7 +569,7 @@
   "imo": 0,
   "name": "KARLUK",
   "type": 30,
-  "updated": "2026-12-06T00:17:32+00:00"
+  "updated": "2026-12-12T18:59:48+00:00"
  },
  "367109000": {
   "destination": "PORT ANGELES WA",
@@ -608,7 +621,7 @@
   "imo": 0,
   "name": "CRANE",
   "type": 30,
-  "updated": "2026-12-12T03:44:21+00:00"
+  "updated": "2026-12-12T19:02:15+00:00"
  },
  "367124390": {
   "destination": "NEPUNE BEACH",
@@ -660,7 +673,7 @@
   "imo": 0,
   "name": "SAN JUAN ENTERPRISE",
   "type": 0,
-  "updated": "2026-12-10T20:23:47+00:00"
+  "updated": "2026-12-12T19:01:16+00:00"
  },
  "367347000": {
   "destination": "ANACORTES,WA",
@@ -816,7 +829,7 @@
   "imo": 0,
   "name": "HENRY ISLAND",
   "type": 70,
-  "updated": "2026-12-09T13:45:48+00:00"
+  "updated": "2026-12-12T19:00:42+00:00"
  },
  "367649320": {
   "destination": "",
@@ -1037,7 +1050,7 @@
   "imo": 0,
   "name": "GALLIVANT",
   "type": 37,
-  "updated": "2026-12-06T16:41:23+00:00"
+  "updated": "2026-12-12T18:59:37+00:00"
  },
  "368199130": {
   "destination": "ANACORTES",
@@ -1050,7 +1063,7 @@
   "imo": 0,
   "name": "DAYBREAK",
   "type": 37,
-  "updated": "2026-12-06T00:18:14+00:00"
+  "updated": "2026-12-12T19:00:19+00:00"
  },
  "368240710": {
   "destination": "ANACORTES",
@@ -1231,8 +1244,8 @@
   },
   "imo": 9272060,
   "name": "OCEAN GUARDIAN",
-  "type": 0,
-  "updated": "2026-12-12T03:43:14+00:00"
+  "type": 98,
+  "updated": "2026-12-12T19:01:16+00:00"
  },
  "369264000": {
   "destination": "LOCAL",
@@ -1349,7 +1362,7 @@
   "imo": 1043085,
   "name": "DELOS T",
   "type": 80,
-  "updated": "2026-12-10T20:23:58+00:00"
+  "updated": "2026-12-12T18:59:58+00:00"
  },
  "563080300": {
   "destination": "CAVAN",
@@ -1415,6 +1428,19 @@
   "name": "ST GEORGE",
   "type": 80,
   "updated": "2026-12-08T04:33:06+00:00"
+ },
+ "636022656": {
+  "destination": "CAVAN",
+  "dimension": {
+   "A": 244,
+   "B": 103,
+   "C": 21,
+   "D": 21
+  },
+  "imo": 9219795,
+  "name": "MSC DENISSE X",
+  "type": 73,
+  "updated": "2026-12-12T19:00:57+00:00"
  },
  "636024866": {
   "destination": "CHERRY POINT",
