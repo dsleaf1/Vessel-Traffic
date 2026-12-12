@@ -91,7 +91,7 @@
   "updated": "2026-11-30T12:21:53+00:00"
  },
  "303442000": {
-  "destination": "EVERETT",
+  "destination": "PORT MELLON",
   "dimension": {
    "A": 0,
    "B": 0,
@@ -101,7 +101,7 @@
   "imo": 8842442,
   "name": "HERCULES",
   "type": 52,
-  "updated": "2026-12-05T18:13:19+00:00"
+  "updated": "2026-12-12T03:44:07+00:00"
  },
  "303547000": {
   "destination": "PUGET SOUND OPS",
@@ -569,7 +569,7 @@
   "imo": 9351062,
   "name": "OVERSEAS HOUSTON",
   "type": 80,
-  "updated": "2026-12-11T10:33:04+00:00"
+  "updated": "2026-12-12T03:45:05+00:00"
  },
  "367115000": {
   "destination": "",
@@ -608,7 +608,7 @@
   "imo": 0,
   "name": "CRANE",
   "type": 30,
-  "updated": "2026-12-10T04:44:09+00:00"
+  "updated": "2026-12-12T03:44:21+00:00"
  },
  "367124390": {
   "destination": "NEPUNE BEACH",
@@ -764,7 +764,7 @@
   "imo": 0,
   "name": "ZEALOT",
   "type": 30,
-  "updated": "2026-12-11T10:33:09+00:00"
+  "updated": "2026-12-12T03:45:08+00:00"
  },
  "367463310": {
   "destination": "ANACORTES",
@@ -1065,6 +1065,19 @@
   "type": 37,
   "updated": "2026-12-09T13:47:17+00:00"
  },
+ "368250000": {
+  "destination": "KETCHIKAN",
+  "dimension": {
+   "A": 32,
+   "B": 84,
+   "C": 13,
+   "D": 13
+  },
+  "imo": 9145205,
+  "name": "KENNICOTT",
+  "type": 60,
+  "updated": "2026-12-12T03:44:15+00:00"
+ },
  "368282930": {
   "destination": "ANACORTES",
   "dimension": {
@@ -1219,7 +1232,7 @@
   "imo": 9272060,
   "name": "OCEAN GUARDIAN",
   "type": 0,
-  "updated": "2026-12-10T04:43:14+00:00"
+  "updated": "2026-12-12T03:43:14+00:00"
  },
  "369264000": {
   "destination": "LOCAL",
