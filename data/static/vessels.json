@@ -751,7 +751,7 @@
   "imo": 0,
   "name": "GUEMES",
   "type": 60,
-  "updated": "2026-12-11T10:33:00+00:00"
+  "updated": "2026-12-13T07:57:09+00:00"
  },
  "367420850": {
   "destination": "ANACORTES MARINA",
@@ -777,7 +777,7 @@
   "imo": 0,
   "name": "ZEALOT",
   "type": 30,
-  "updated": "2026-12-12T03:45:08+00:00"
+  "updated": "2026-12-13T07:57:11+00:00"
  },
  "367463310": {
   "destination": "ANACORTES",
@@ -920,7 +920,7 @@
   "imo": 0,
   "name": "ZENITH",
   "type": 30,
-  "updated": "2026-12-11T10:34:29+00:00"
+  "updated": "2026-12-13T07:58:39+00:00"
  },
  "367771000": {
   "destination": "ANACORTES",
@@ -946,7 +946,7 @@
   "imo": 0,
   "name": "SEA BEAR",
   "type": 37,
-  "updated": "2026-12-11T10:35:06+00:00"
+  "updated": "2026-12-13T07:59:07+00:00"
  },
  "368004090": {
   "destination": "ANACORTES",
@@ -1037,7 +1037,7 @@
   "imo": 0,
   "name": "SAN JUAN CHARGER",
   "type": 0,
-  "updated": "2026-12-10T04:45:03+00:00"
+  "updated": "2026-12-13T07:57:08+00:00"
  },
  "368170760": {
   "destination": "AK",
@@ -1076,7 +1076,7 @@
   "imo": 0,
   "name": "DIVERTIMENTO",
   "type": 37,
-  "updated": "2026-12-09T13:47:17+00:00"
+  "updated": "2026-12-13T07:59:19+00:00"
  },
  "368250000": {
   "destination": "KETCHIKAN",
@@ -1350,6 +1350,19 @@
   "name": "NAKHAL SILVER",
   "type": 80,
   "updated": "2026-11-29T03:40:44+00:00"
+ },
+ "538011180": {
+  "destination": "US OTS",
+  "dimension": {
+   "A": 178,
+   "B": 22,
+   "C": 21,
+   "D": 11
+  },
+  "imo": 9967184,
+  "name": "PACIFIC GINKGO",
+  "type": 70,
+  "updated": "2026-12-13T07:56:48+00:00"
  },
  "538011987": {
   "destination": "CHERRY PT.WA.USA",
