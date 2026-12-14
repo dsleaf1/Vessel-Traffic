@@ -34,9 +34,9 @@
    "D": 5
   },
   "imo": 0,
-  "name": "BUOY 2-91%",
+  "name": "BUOY 2-74%",
   "type": 0,
-  "updated": "2026-12-07T15:19:33+00:00"
+  "updated": "2026-12-14T11:01:49+00:00"
  },
  "262500217": {
   "destination": "",
@@ -60,9 +60,9 @@
    "D": 5
   },
   "imo": 0,
-  "name": "BUOY 1-95%",
+  "name": "BUOY 1-92%",
   "type": 0,
-  "updated": "2026-12-12T19:00:31+00:00"
+  "updated": "2026-12-14T11:00:14+00:00"
  },
  "262503075": {
   "destination": "",
@@ -195,7 +195,7 @@
   "updated": "2026-12-05T09:14:20+00:00"
  },
  "338110000": {
-  "destination": "USLGB",
+  "destination": "USOTS",
   "dimension": {
    "A": 148,
    "B": 35,
@@ -205,7 +205,7 @@
   "imo": 9704790,
   "name": "LOUISIANA",
   "type": 80,
-  "updated": "2026-11-23T03:38:10+00:00"
+  "updated": "2026-12-14T11:02:17+00:00"
  },
  "338158000": {
   "destination": "PORT ANGELES, WA",
@@ -387,7 +387,7 @@
   "imo": 7808140,
   "name": "WSF CHELAN",
   "type": 60,
-  "updated": "2026-12-08T04:30:42+00:00"
+  "updated": "2026-12-14T11:00:41+00:00"
  },
  "366710820": {
   "destination": "WSF TERMINAL",
@@ -413,7 +413,7 @@
   "imo": 7802536,
   "name": "U.S. INTREPID",
   "type": 30,
-  "updated": "2026-12-12T18:59:54+00:00"
+  "updated": "2026-12-14T10:59:55+00:00"
  },
  "366767140": {
   "destination": "ANACORTES",
@@ -647,7 +647,7 @@
   "imo": 0,
   "name": "CRANE",
   "type": 30,
-  "updated": "2026-12-12T19:02:15+00:00"
+  "updated": "2026-12-14T11:02:18+00:00"
  },
  "367124390": {
   "destination": "NEPUNE BEACH",
@@ -676,7 +676,7 @@
   "updated": "2026-12-04T18:26:24+00:00"
  },
  "367301480": {
-  "destination": "ANACORTES",
+  "destination": "US^0U5R>0U5Q",
   "dimension": {
    "A": 15,
    "B": 15,
@@ -686,7 +686,7 @@
   "imo": 9409924,
   "name": "VALOR",
   "type": 52,
-  "updated": "2026-12-09T13:46:38+00:00"
+  "updated": "2026-12-14T10:59:59+00:00"
  },
  "367313160": {
   "destination": "ANACORTES",
@@ -699,7 +699,7 @@
   "imo": 0,
   "name": "SAN JUAN ENTERPRISE",
   "type": 0,
-  "updated": "2026-12-12T19:01:16+00:00"
+  "updated": "2026-12-14T11:01:20+00:00"
  },
  "367347000": {
   "destination": "ANACORTES,WA",
@@ -910,7 +910,7 @@
   "updated": "2026-12-02T16:05:07+00:00"
  },
  "367741150": {
-  "destination": "VENDOVI",
+  "destination": "ANACORTES",
   "dimension": {
    "A": 16,
    "B": 12,
@@ -920,7 +920,7 @@
   "imo": 0,
   "name": "DR MILTON WANER",
   "type": 52,
-  "updated": "2026-12-13T23:38:49+00:00"
+  "updated": "2026-12-14T11:01:58+00:00"
  },
  "367764750": {
   "destination": "ANACORTES, WA",
@@ -985,7 +985,7 @@
   "imo": 0,
   "name": "NORDLAND II",
   "type": 69,
-  "updated": "2026-12-11T10:32:35+00:00"
+  "updated": "2026-12-14T11:02:33+00:00"
  },
  "368013040": {
   "destination": "ELLIOTT BAY",
@@ -1076,7 +1076,7 @@
   "imo": 0,
   "name": "GALLIVANT",
   "type": 37,
-  "updated": "2026-12-12T18:59:37+00:00"
+  "updated": "2026-12-14T10:59:39+00:00"
  },
  "368199130": {
   "destination": "ANACORTES",
@@ -1350,6 +1350,19 @@
   "name": "SILVER JOAN",
   "type": 80,
   "updated": "2026-11-30T12:21:40+00:00"
+ },
+ "538004968": {
+  "destination": "USFDT",
+  "dimension": {
+   "A": 150,
+   "B": 33,
+   "C": 8,
+   "D": 24
+  },
+  "imo": 9539925,
+  "name": "ARDMORE SEAVENTURE",
+  "type": 80,
+  "updated": "2026-12-14T11:01:12+00:00"
  },
  "538005036": {
   "destination": "US OTS",
