@@ -452,7 +452,7 @@
   "imo": 8835360,
   "name": "WSF YAKIMA",
   "type": 0,
-  "updated": "2026-12-11T10:34:26+00:00"
+  "updated": "2026-12-15T08:34:29+00:00"
  },
  "366773090": {
   "destination": "",
@@ -569,7 +569,7 @@
   "imo": 8971877,
   "name": "MARSHALL FOSS",
   "type": 31,
-  "updated": "2026-12-11T10:34:47+00:00"
+  "updated": "2026-12-15T08:33:02+00:00"
  },
  "367006570": {
   "destination": "ANACORTES, WA",
@@ -596,6 +596,19 @@
   "name": "KARLUK",
   "type": 30,
   "updated": "2026-12-12T18:59:48+00:00"
+ },
+ "367103880": {
+  "destination": "DELTA BC",
+  "dimension": {
+   "A": 6,
+   "B": 16,
+   "C": 3,
+   "D": 6
+  },
+  "imo": 0,
+  "name": "TRIUMPH",
+  "type": 52,
+  "updated": "2026-12-15T08:33:39+00:00"
  },
  "367109000": {
   "destination": "PORT ANGELES WA",
@@ -777,7 +790,7 @@
   "imo": 0,
   "name": "GUEMES",
   "type": 60,
-  "updated": "2026-12-13T07:57:09+00:00"
+  "updated": "2026-12-15T08:33:09+00:00"
  },
  "367420850": {
   "destination": "ANACORTES MARINA",
@@ -803,7 +816,7 @@
   "imo": 0,
   "name": "ZEALOT",
   "type": 30,
-  "updated": "2026-12-13T07:57:11+00:00"
+  "updated": "2026-12-15T08:33:11+00:00"
  },
  "367463310": {
   "destination": "ANACORTES",
@@ -985,7 +998,7 @@
   "imo": 0,
   "name": "NORDLAND II",
   "type": 69,
-  "updated": "2026-12-14T11:02:33+00:00"
+  "updated": "2026-12-15T08:34:22+00:00"
  },
  "368013040": {
   "destination": "ELLIOTT BAY",
@@ -1024,7 +1037,7 @@
   "imo": 0,
   "name": "ICEBERG PT.",
   "type": 30,
-  "updated": "2026-12-07T15:21:17+00:00"
+  "updated": "2026-12-15T08:31:42+00:00"
  },
  "368042310": {
   "destination": "BELINGHAM",
@@ -1401,7 +1414,7 @@
   "imo": 9967184,
   "name": "PACIFIC GINKGO",
   "type": 70,
-  "updated": "2026-12-13T23:38:48+00:00"
+  "updated": "2026-12-15T08:32:49+00:00"
  },
  "538011987": {
   "destination": "CHERRY PT.WA.USA",
