@@ -259,6 +259,19 @@
   "type": 57,
   "updated": "2026-12-04T18:25:27+00:00"
  },
+ "338922000": {
+  "destination": "BURROWS BAY",
+  "dimension": {
+   "A": 30,
+   "B": 23,
+   "C": 6,
+   "D": 5
+  },
+  "imo": 0,
+  "name": "CG HENRY BLAKE",
+  "type": 90,
+  "updated": "2026-12-16T03:57:28+00:00"
+ },
  "352001945": {
   "destination": "CAVAN>USCP4",
   "dimension": {
@@ -400,7 +413,7 @@
   "imo": 7808152,
   "name": "WSF SEALTH",
   "type": 60,
-  "updated": "2026-12-05T18:11:55+00:00"
+  "updated": "2026-12-16T03:56:29+00:00"
  },
  "366761830": {
   "destination": "ANACORTES, WA",
@@ -452,7 +465,7 @@
   "imo": 8835360,
   "name": "WSF YAKIMA",
   "type": 0,
-  "updated": "2026-12-15T08:34:29+00:00"
+  "updated": "2026-12-16T03:58:26+00:00"
  },
  "366773090": {
   "destination": "",
@@ -466,6 +479,19 @@
   "name": "WSF TILLIKUM",
   "type": 60,
   "updated": "2026-11-23T03:36:27+00:00"
+ },
+ "366887300": {
+  "destination": "US^0UH0>02JK",
+  "dimension": {
+   "A": 19,
+   "B": 20,
+   "C": 6,
+   "D": 5
+  },
+  "imo": 9139830,
+  "name": "GUARD",
+  "type": 52,
+  "updated": "2026-12-16T03:58:04+00:00"
  },
  "366887970": {
   "destination": "US^0U5Q>?? ???",
@@ -673,7 +699,7 @@
   "imo": 8978485,
   "name": "NRC COLUMBIA",
   "type": 54,
-  "updated": "2026-12-06T22:58:57+00:00"
+  "updated": "2026-12-16T03:58:57+00:00"
  },
  "367144000": {
   "destination": "BELLINGHAM",
@@ -985,7 +1011,7 @@
   "imo": 0,
   "name": "SEA BEAR",
   "type": 37,
-  "updated": "2026-12-13T23:41:08+00:00"
+  "updated": "2026-12-16T03:59:10+00:00"
  },
  "368004090": {
   "destination": "ANACORTES",
@@ -1076,7 +1102,7 @@
   "imo": 0,
   "name": "SAN JUAN CHARGER",
   "type": 0,
-  "updated": "2026-12-13T23:39:09+00:00"
+  "updated": "2026-12-16T03:57:15+00:00"
  },
  "368170760": {
   "destination": "AK",
@@ -1414,7 +1440,7 @@
   "imo": 9967184,
   "name": "PACIFIC GINKGO",
   "type": 70,
-  "updated": "2026-12-15T08:32:49+00:00"
+  "updated": "2026-12-16T03:56:49+00:00"
  },
  "538011987": {
   "destination": "CHERRY PT.WA.USA",
