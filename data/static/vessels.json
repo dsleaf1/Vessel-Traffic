@@ -25,6 +25,19 @@
   "type": 0,
   "updated": "2026-12-08T04:31:03+00:00"
  },
+ "235111639": {
+  "destination": "KR YOS",
+  "dimension": {
+   "A": 186,
+   "B": 39,
+   "C": 10,
+   "D": 26
+  },
+  "imo": 9719496,
+  "name": "BW LIBRA",
+  "type": 80,
+  "updated": "2026-12-17T23:50:25+00:00"
+ },
  "251310626": {
   "destination": "",
   "dimension": {
@@ -193,6 +206,19 @@
   "name": "OCEAN GORDON",
   "type": 52,
   "updated": "2026-12-06T00:16:57+00:00"
+ },
+ "338010000": {
+  "destination": "PUGET SOUND OPS",
+  "dimension": {
+   "A": 8,
+   "B": 15,
+   "C": 2,
+   "D": 4
+  },
+  "imo": 0,
+  "name": "CHIEF ARROW",
+  "type": 53,
+  "updated": "2026-12-17T23:49:59+00:00"
  },
  "338066000": {
   "destination": "ANACORTES,WA",
@@ -439,7 +465,7 @@
   "imo": 7808152,
   "name": "WSF SEALTH",
   "type": 60,
-  "updated": "2026-12-17T20:30:18+00:00"
+  "updated": "2026-12-17T23:48:20+00:00"
  },
  "366761830": {
   "destination": "ANACORTES, WA",
@@ -483,15 +509,15 @@
  "366772750": {
   "destination": "",
   "dimension": {
-   "A": 21,
-   "B": 95,
-   "C": 9,
-   "D": 13
+   "A": 19,
+   "B": 97,
+   "C": 11,
+   "D": 11
   },
   "imo": 8835360,
   "name": "WSF YAKIMA",
-  "type": 60,
-  "updated": "2026-12-17T02:55:32+00:00"
+  "type": 0,
+  "updated": "2026-12-17T23:50:55+00:00"
  },
  "366773090": {
   "destination": "",
@@ -582,7 +608,7 @@
   "imo": 0,
   "name": "SIOUX ARROW",
   "type": 53,
-  "updated": "2026-12-12T19:00:20+00:00"
+  "updated": "2026-12-17T23:49:22+00:00"
  },
  "366975190": {
   "destination": "ANACORTES",
@@ -699,7 +725,7 @@
   "imo": 0,
   "name": "DAVID B",
   "type": 60,
-  "updated": "2026-12-17T16:01:05+00:00"
+  "updated": "2026-12-17T23:49:06+00:00"
  },
  "367122990": {
   "destination": "JUNEAU",
@@ -868,7 +894,7 @@
   "imo": 0,
   "name": "ZEALOT",
   "type": 30,
-  "updated": "2026-12-16T15:15:02+00:00"
+  "updated": "2026-12-17T23:51:01+00:00"
  },
  "367463310": {
   "destination": "ANACORTES",
@@ -881,7 +907,7 @@
   "imo": 0,
   "name": "ZORRO",
   "type": 37,
-  "updated": "2026-12-17T20:30:13+00:00"
+  "updated": "2026-12-17T23:48:17+00:00"
  },
  "367499470": {
   "destination": "ANACORTES",
@@ -1144,7 +1170,7 @@
   "updated": "2026-11-22T17:43:07+00:00"
  },
  "368113590": {
-  "destination": "",
+  "destination": "FRIDAY HARBOR",
   "dimension": {
    "A": 23,
    "B": 4,
@@ -1154,7 +1180,20 @@
   "imo": 0,
   "name": "SAN JUAN CHARGER",
   "type": 0,
-  "updated": "2026-12-16T22:43:06+00:00"
+  "updated": "2026-12-17T23:49:12+00:00"
+ },
+ "368127000": {
+  "destination": "US OTS",
+  "dimension": {
+   "A": 207,
+   "B": 44,
+   "C": 19,
+   "D": 25
+  },
+  "imo": 9642083,
+  "name": "WASHINGTON",
+  "type": 80,
+  "updated": "2026-12-17T23:48:06+00:00"
  },
  "368170080": {
   "destination": "SEATTLE",
@@ -1193,7 +1232,7 @@
   "imo": 0,
   "name": "DAYBREAK",
   "type": 37,
-  "updated": "2026-12-17T09:24:20+00:00"
+  "updated": "2026-12-17T23:48:20+00:00"
  },
  "368240710": {
   "destination": "ANACORTES",
@@ -1609,7 +1648,7 @@
   "imo": 9710490,
   "name": "SEAWAYS KENOSHA",
   "type": 80,
-  "updated": "2026-12-17T09:25:30+00:00"
+  "updated": "2026-12-17T23:49:29+00:00"
  },
  "636021942": {
   "destination": "USOTS",
@@ -1648,7 +1687,7 @@
   "imo": 9945203,
   "name": "BOREAL VOYAGER",
   "type": 80,
-  "updated": "2026-12-17T02:55:31+00:00"
+  "updated": "2026-12-17T23:49:30+00:00"
  },
  "636024866": {
   "destination": "CHERRY POINT",
