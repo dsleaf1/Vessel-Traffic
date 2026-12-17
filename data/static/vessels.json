@@ -130,7 +130,7 @@
   "updated": "2026-12-05T01:16:12+00:00"
  },
  "303656000": {
-  "destination": "USCLM>USCP4",
+  "destination": "USCP4>USCLM",
   "dimension": {
    "A": 241,
    "B": 46,
@@ -140,7 +140,7 @@
   "imo": 9271432,
   "name": "ALASKAN LEGEND",
   "type": 80,
-  "updated": "2026-12-17T02:54:29+00:00"
+  "updated": "2026-12-17T20:30:29+00:00"
  },
  "311001157": {
   "destination": "JPKWS>USFDT",
@@ -387,7 +387,7 @@
   "imo": 0,
   "name": "STRAIT ARROW",
   "type": 99,
-  "updated": "2026-12-08T15:57:50+00:00"
+  "updated": "2026-12-17T20:28:39+00:00"
  },
  "366688750": {
   "destination": "EGEGIK",
@@ -400,7 +400,7 @@
   "imo": 7308322,
   "name": "WESTWARD",
   "type": 30,
-  "updated": "2026-12-17T15:59:38+00:00"
+  "updated": "2026-12-17T20:29:38+00:00"
  },
  "366695810": {
   "destination": "LOCAL SHIFTS",
@@ -439,7 +439,7 @@
   "imo": 7808152,
   "name": "WSF SEALTH",
   "type": 60,
-  "updated": "2026-12-16T03:56:29+00:00"
+  "updated": "2026-12-17T20:30:18+00:00"
  },
  "366761830": {
   "destination": "ANACORTES, WA",
@@ -595,7 +595,7 @@
   "imo": 0,
   "name": "ROSARIO",
   "type": 31,
-  "updated": "2026-12-17T09:24:15+00:00"
+  "updated": "2026-12-17T20:30:16+00:00"
  },
  "366978710": {
   "destination": "US^0UNV>?? ???",
@@ -881,7 +881,7 @@
   "imo": 0,
   "name": "ZORRO",
   "type": 37,
-  "updated": "2026-12-17T16:00:12+00:00"
+  "updated": "2026-12-17T20:30:13+00:00"
  },
  "367499470": {
   "destination": "ANACORTES",
@@ -1050,7 +1050,7 @@
   "imo": 0,
   "name": "SEA BEAR",
   "type": 37,
-  "updated": "2026-12-16T22:41:11+00:00"
+  "updated": "2026-12-17T20:29:11+00:00"
  },
  "368004090": {
   "destination": "ANACORTES",
@@ -1076,7 +1076,7 @@
   "imo": 9837212,
   "name": "ONECURE",
   "type": 57,
-  "updated": "2026-12-17T15:59:33+00:00"
+  "updated": "2026-12-17T20:29:33+00:00"
  },
  "368013040": {
   "destination": "ELLIOTT BAY",
@@ -1206,7 +1206,7 @@
   "imo": 0,
   "name": "DIVERTIMENTO",
   "type": 37,
-  "updated": "2026-12-17T15:59:23+00:00"
+  "updated": "2026-12-17T20:29:23+00:00"
  },
  "368250000": {
   "destination": "KETCHIKAN",
@@ -1336,7 +1336,7 @@
   "imo": 7809455,
   "name": "PATRICIA_LEE",
   "type": 30,
-  "updated": "2026-12-17T16:00:26+00:00"
+  "updated": "2026-12-17T20:30:26+00:00"
  },
  "369037000": {
   "destination": "LONG BEACH, CA",
@@ -1349,7 +1349,7 @@
   "imo": 9704788,
   "name": "TEXAS",
   "type": 80,
-  "updated": "2026-12-16T22:41:17+00:00"
+  "updated": "2026-12-17T20:29:18+00:00"
  },
  "369042000": {
   "destination": "CHERRY PT, WA",
