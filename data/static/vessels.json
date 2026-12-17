@@ -400,7 +400,7 @@
   "imo": 7308322,
   "name": "WESTWARD",
   "type": 30,
-  "updated": "2026-12-17T02:53:46+00:00"
+  "updated": "2026-12-17T15:59:38+00:00"
  },
  "366695810": {
   "destination": "LOCAL SHIFTS",
@@ -452,7 +452,7 @@
   "imo": 7802536,
   "name": "U.S. INTREPID",
   "type": 30,
-  "updated": "2026-12-17T02:53:56+00:00"
+  "updated": "2026-12-17T15:59:57+00:00"
  },
  "366767140": {
   "destination": "ANACORTES",
@@ -699,7 +699,7 @@
   "imo": 0,
   "name": "DAVID B",
   "type": 60,
-  "updated": "2026-12-17T02:55:11+00:00"
+  "updated": "2026-12-17T16:01:05+00:00"
  },
  "367122990": {
   "destination": "JUNEAU",
@@ -741,7 +741,7 @@
   "updated": "2026-12-04T18:26:24+00:00"
  },
  "367301480": {
-  "destination": "US^0U5R>0U5Q",
+  "destination": "XX XXX>?? ???",
   "dimension": {
    "A": 15,
    "B": 15,
@@ -751,7 +751,7 @@
   "imo": 9409924,
   "name": "VALOR",
   "type": 52,
-  "updated": "2026-12-14T10:59:59+00:00"
+  "updated": "2026-12-17T15:58:16+00:00"
  },
  "367313160": {
   "destination": "ANACORTES",
@@ -881,7 +881,7 @@
   "imo": 0,
   "name": "ZORRO",
   "type": 37,
-  "updated": "2026-12-16T22:42:11+00:00"
+  "updated": "2026-12-17T16:00:12+00:00"
  },
  "367499470": {
   "destination": "ANACORTES",
@@ -974,6 +974,19 @@
   "type": 31,
   "updated": "2026-12-02T16:05:07+00:00"
  },
+ "367717390": {
+  "destination": "PUGET SOUND OPS",
+  "dimension": {
+   "A": 15,
+   "B": 7,
+   "C": 4,
+   "D": 3
+  },
+  "imo": 0,
+  "name": "PINTAIL",
+  "type": 70,
+  "updated": "2026-12-17T15:58:35+00:00"
+ },
  "367741150": {
   "destination": "ANACORTES",
   "dimension": {
@@ -1063,7 +1076,7 @@
   "imo": 9837212,
   "name": "ONECURE",
   "type": 57,
-  "updated": "2026-12-17T02:53:33+00:00"
+  "updated": "2026-12-17T15:59:33+00:00"
  },
  "368013040": {
   "destination": "ELLIOTT BAY",
@@ -1193,7 +1206,7 @@
   "imo": 0,
   "name": "DIVERTIMENTO",
   "type": 37,
-  "updated": "2026-12-13T07:59:19+00:00"
+  "updated": "2026-12-17T15:59:23+00:00"
  },
  "368250000": {
   "destination": "KETCHIKAN",
@@ -1219,7 +1232,7 @@
   "imo": 0,
   "name": "FACING WEST",
   "type": 37,
-  "updated": "2026-12-17T09:23:59+00:00"
+  "updated": "2026-12-17T16:00:00+00:00"
  },
  "368255870": {
   "destination": "ANACORTES",
@@ -1323,7 +1336,7 @@
   "imo": 7809455,
   "name": "PATRICIA_LEE",
   "type": 30,
-  "updated": "2026-12-17T09:24:26+00:00"
+  "updated": "2026-12-17T16:00:26+00:00"
  },
  "369037000": {
   "destination": "LONG BEACH, CA",
