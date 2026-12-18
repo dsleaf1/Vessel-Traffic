@@ -309,7 +309,7 @@
   "imo": 9877597,
   "name": "CAPE HATTERAS",
   "type": 57,
-  "updated": "2026-12-18T02:49:17+00:00"
+  "updated": "2026-12-18T08:55:23+00:00"
  },
  "338922000": {
   "destination": "BURROWS BAY",
@@ -767,7 +767,7 @@
   "updated": "2026-12-04T18:26:24+00:00"
  },
  "367183360": {
-  "destination": "ANACORTES",
+  "destination": "FERNDALE",
   "dimension": {
    "A": 7,
    "B": 21,
@@ -777,10 +777,10 @@
   "imo": 57121100,
   "name": "OLYMPIC SCOUT",
   "type": 31,
-  "updated": "2026-12-18T02:50:15+00:00"
+  "updated": "2026-12-18T08:54:48+00:00"
  },
  "367301480": {
-  "destination": "XX XXX>?? ???",
+  "destination": "ANACORTES",
   "dimension": {
    "A": 15,
    "B": 15,
@@ -790,7 +790,7 @@
   "imo": 9409924,
   "name": "VALOR",
   "type": 52,
-  "updated": "2026-12-17T15:58:16+00:00"
+  "updated": "2026-12-18T08:57:14+00:00"
  },
  "367313160": {
   "destination": "ANACORTES",
@@ -803,7 +803,7 @@
   "imo": 0,
   "name": "SAN JUAN ENTERPRISE",
   "type": 0,
-  "updated": "2026-12-17T09:24:07+00:00"
+  "updated": "2026-12-18T08:57:08+00:00"
  },
  "367347000": {
   "destination": "ANACORTES,WA",
@@ -959,7 +959,7 @@
   "imo": 0,
   "name": "HENRY ISLAND",
   "type": 70,
-  "updated": "2026-12-18T02:51:44+00:00"
+  "updated": "2026-12-18T08:57:45+00:00"
  },
  "367649320": {
   "destination": "",
@@ -972,7 +972,7 @@
   "imo": 97202510,
   "name": "WSF SAMISH",
   "type": 60,
-  "updated": "2026-12-17T09:25:30+00:00"
+  "updated": "2026-12-18T08:55:30+00:00"
  },
  "367677130": {
   "destination": "PORT ANGELES",
@@ -1596,7 +1596,7 @@
   "imo": 9967184,
   "name": "PACIFIC GINKGO",
   "type": 70,
-  "updated": "2026-12-18T02:50:51+00:00"
+  "updated": "2026-12-18T08:56:51+00:00"
  },
  "538011987": {
   "destination": "CHERRY PT.WA.USA",
