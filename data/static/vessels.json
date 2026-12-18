@@ -309,7 +309,7 @@
   "imo": 9877597,
   "name": "CAPE HATTERAS",
   "type": 57,
-  "updated": "2026-12-17T09:25:26+00:00"
+  "updated": "2026-12-18T02:49:17+00:00"
  },
  "338922000": {
   "destination": "BURROWS BAY",
@@ -725,7 +725,7 @@
   "imo": 0,
   "name": "DAVID B",
   "type": 60,
-  "updated": "2026-12-17T23:49:06+00:00"
+  "updated": "2026-12-18T02:49:13+00:00"
  },
  "367122990": {
   "destination": "JUNEAU",
@@ -738,7 +738,7 @@
   "imo": 0,
   "name": "CRANE",
   "type": 30,
-  "updated": "2026-12-17T02:56:24+00:00"
+  "updated": "2026-12-18T02:50:27+00:00"
  },
  "367124390": {
   "destination": "NEPUNE BEACH",
@@ -765,6 +765,19 @@
   "name": "COLUMBIA",
   "type": 60,
   "updated": "2026-12-04T18:26:24+00:00"
+ },
+ "367183360": {
+  "destination": "ANACORTES",
+  "dimension": {
+   "A": 7,
+   "B": 21,
+   "C": 4,
+   "D": 4
+  },
+  "imo": 57121100,
+  "name": "OLYMPIC SCOUT",
+  "type": 31,
+  "updated": "2026-12-18T02:50:15+00:00"
  },
  "367301480": {
   "destination": "XX XXX>?? ???",
@@ -894,7 +907,7 @@
   "imo": 0,
   "name": "ZEALOT",
   "type": 30,
-  "updated": "2026-12-17T23:51:01+00:00"
+  "updated": "2026-12-18T02:51:08+00:00"
  },
  "367463310": {
   "destination": "ANACORTES",
@@ -946,7 +959,7 @@
   "imo": 0,
   "name": "HENRY ISLAND",
   "type": 70,
-  "updated": "2026-12-12T19:00:42+00:00"
+  "updated": "2026-12-18T02:51:44+00:00"
  },
  "367649320": {
   "destination": "",
@@ -1336,7 +1349,7 @@
   "imo": 0,
   "name": "DUTCHMAN",
   "type": 30,
-  "updated": "2026-12-17T02:54:25+00:00"
+  "updated": "2026-12-18T02:50:01+00:00"
  },
  "368414830": {
   "destination": "BELLINGHAM",
@@ -1439,8 +1452,8 @@
   },
   "imo": 9272060,
   "name": "OCEAN GUARDIAN",
-  "type": 0,
-  "updated": "2026-12-17T09:26:02+00:00"
+  "type": 98,
+  "updated": "2026-12-18T02:50:03+00:00"
  },
  "369264000": {
   "destination": "LOCAL",
@@ -1559,6 +1572,19 @@
   "type": 80,
   "updated": "2026-11-29T03:40:44+00:00"
  },
+ "538009206": {
+  "destination": "USFDT",
+  "dimension": {
+   "A": 205,
+   "B": 45,
+   "C": 25,
+   "D": 19
+  },
+  "imo": 9893113,
+  "name": "PACIFIC CORAL",
+  "type": 80,
+  "updated": "2026-12-18T02:51:48+00:00"
+ },
  "538011180": {
   "destination": "US OTS",
   "dimension": {
@@ -1570,7 +1596,7 @@
   "imo": 9967184,
   "name": "PACIFIC GINKGO",
   "type": 70,
-  "updated": "2026-12-16T15:14:50+00:00"
+  "updated": "2026-12-18T02:50:51+00:00"
  },
  "538011987": {
   "destination": "CHERRY PT.WA.USA",
