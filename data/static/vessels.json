@@ -286,7 +286,7 @@
   "updated": "2026-12-03T18:09:07+00:00"
  },
  "338616000": {
-  "destination": "US CLM",
+  "destination": "US OTS",
   "dimension": {
    "A": 184,
    "B": 20,
@@ -296,7 +296,7 @@
   "imo": 9492684,
   "name": "DUBLIN SEA",
   "type": 57,
-  "updated": "2026-12-04T18:25:27+00:00"
+  "updated": "2026-12-18T15:41:12+00:00"
  },
  "338725000": {
   "destination": "ANACORTES WA",
@@ -426,7 +426,7 @@
   "imo": 7308322,
   "name": "WESTWARD",
   "type": 30,
-  "updated": "2026-12-17T20:29:38+00:00"
+  "updated": "2026-12-18T15:41:42+00:00"
  },
  "366695810": {
   "destination": "LOCAL SHIFTS",
@@ -621,7 +621,7 @@
   "imo": 0,
   "name": "ROSARIO",
   "type": 31,
-  "updated": "2026-12-17T20:30:16+00:00"
+  "updated": "2026-12-18T15:42:18+00:00"
  },
  "366978710": {
   "destination": "US^0UNV>?? ???",
@@ -673,7 +673,7 @@
   "imo": 0,
   "name": "KARLUK",
   "type": 30,
-  "updated": "2026-12-16T22:41:56+00:00"
+  "updated": "2026-12-18T15:41:58+00:00"
  },
  "367103880": {
   "destination": "DELTA BC",
@@ -1024,7 +1024,7 @@
   "imo": 0,
   "name": "PINTAIL",
   "type": 70,
-  "updated": "2026-12-17T15:58:35+00:00"
+  "updated": "2026-12-18T15:40:36+00:00"
  },
  "367741150": {
   "destination": "ANACORTES",
@@ -1063,7 +1063,7 @@
   "imo": 0,
   "name": "ZENITH",
   "type": 30,
-  "updated": "2026-12-13T23:40:36+00:00"
+  "updated": "2026-12-18T15:40:45+00:00"
  },
  "367771000": {
   "destination": "ANACORTES",
@@ -1115,7 +1115,7 @@
   "imo": 9837212,
   "name": "ONECURE",
   "type": 57,
-  "updated": "2026-12-17T20:29:33+00:00"
+  "updated": "2026-12-18T15:41:35+00:00"
  },
  "368013040": {
   "destination": "ELLIOTT BAY",
@@ -1206,7 +1206,7 @@
   "imo": 9642083,
   "name": "WASHINGTON",
   "type": 80,
-  "updated": "2026-12-17T23:48:06+00:00"
+  "updated": "2026-12-18T15:42:04+00:00"
  },
  "368170080": {
   "destination": "SEATTLE",
@@ -1544,7 +1544,7 @@
   "imo": 9539925,
   "name": "ARDMORE SEAVENTURE",
   "type": 80,
-  "updated": "2026-12-14T11:01:12+00:00"
+  "updated": "2026-12-18T15:41:47+00:00"
  },
  "538005036": {
   "destination": "US OTS",
@@ -1584,6 +1584,19 @@
   "name": "PACIFIC CORAL",
   "type": 80,
   "updated": "2026-12-18T02:51:48+00:00"
+ },
+ "538010470": {
+  "destination": "CAVAN>USOTS",
+  "dimension": {
+   "A": 148,
+   "B": 35,
+   "C": 10,
+   "D": 22
+  },
+  "imo": 9833589,
+  "name": "STI MAVERICK",
+  "type": 89,
+  "updated": "2026-12-18T15:42:22+00:00"
  },
  "538011180": {
   "destination": "US OTS",
