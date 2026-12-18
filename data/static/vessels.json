@@ -426,7 +426,7 @@
   "imo": 7308322,
   "name": "WESTWARD",
   "type": 30,
-  "updated": "2026-12-18T15:41:42+00:00"
+  "updated": "2026-12-18T23:41:41+00:00"
  },
  "366695810": {
   "destination": "LOCAL SHIFTS",
@@ -533,7 +533,7 @@
   "updated": "2026-11-23T03:36:27+00:00"
  },
  "366887300": {
-  "destination": "US^0UH0>02JK",
+  "destination": "ANACORTES",
   "dimension": {
    "A": 19,
    "B": 20,
@@ -543,7 +543,7 @@
   "imo": 9139830,
   "name": "GUARD",
   "type": 52,
-  "updated": "2026-12-16T03:58:04+00:00"
+  "updated": "2026-12-18T23:41:13+00:00"
  },
  "366887970": {
   "destination": "US^0U5Q>?? ???",
@@ -637,7 +637,7 @@
   "updated": "2026-12-10T04:44:25+00:00"
  },
  "366982320": {
-  "destination": "ANACORTES",
+  "destination": "VENDOVI",
   "dimension": {
    "A": 11,
    "B": 16,
@@ -647,7 +647,7 @@
   "imo": 8971877,
   "name": "MARSHALL FOSS",
   "type": 31,
-  "updated": "2026-12-15T08:33:02+00:00"
+  "updated": "2026-12-18T23:39:44+00:00"
  },
  "367006570": {
   "destination": "ANACORTES, WA",
@@ -803,7 +803,7 @@
   "imo": 0,
   "name": "SAN JUAN ENTERPRISE",
   "type": 0,
-  "updated": "2026-12-18T08:57:08+00:00"
+  "updated": "2026-12-18T23:39:41+00:00"
  },
  "367347000": {
   "destination": "ANACORTES,WA",
@@ -881,7 +881,7 @@
   "imo": 0,
   "name": "GUEMES",
   "type": 60,
-  "updated": "2026-12-15T08:33:09+00:00"
+  "updated": "2026-12-18T23:39:16+00:00"
  },
  "367420850": {
   "destination": "ANACORTES MARINA",
@@ -907,7 +907,7 @@
   "imo": 0,
   "name": "ZEALOT",
   "type": 30,
-  "updated": "2026-12-18T02:51:08+00:00"
+  "updated": "2026-12-18T23:39:00+00:00"
  },
  "367463310": {
   "destination": "ANACORTES",
@@ -959,7 +959,7 @@
   "imo": 0,
   "name": "HENRY ISLAND",
   "type": 70,
-  "updated": "2026-12-18T08:57:45+00:00"
+  "updated": "2026-12-18T23:39:00+00:00"
  },
  "367649320": {
   "destination": "",
@@ -1102,7 +1102,7 @@
   "imo": 0,
   "name": "NORDLAND II",
   "type": 69,
-  "updated": "2026-12-15T08:34:22+00:00"
+  "updated": "2026-12-18T23:41:43+00:00"
  },
  "368006870": {
   "destination": "US ANA",
@@ -1583,7 +1583,7 @@
   "imo": 9893113,
   "name": "PACIFIC CORAL",
   "type": 80,
-  "updated": "2026-12-18T02:51:48+00:00"
+  "updated": "2026-12-18T23:39:48+00:00"
  },
  "538010470": {
   "destination": "CAVAN>USOTS",
