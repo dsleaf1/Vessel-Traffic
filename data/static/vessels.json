@@ -309,7 +309,7 @@
   "imo": 9877597,
   "name": "CAPE HATTERAS",
   "type": 57,
-  "updated": "2026-12-18T08:55:23+00:00"
+  "updated": "2026-12-19T02:43:17+00:00"
  },
  "338922000": {
   "destination": "BURROWS BAY",
@@ -494,7 +494,7 @@
   "updated": "2026-12-10T04:43:27+00:00"
  },
  "366767150": {
-  "destination": "FERNDALE",
+  "destination": "PUGET SOUND OPS",
   "dimension": {
    "A": 24,
    "B": 24,
@@ -504,7 +504,7 @@
   "imo": 9070254,
   "name": "LINDSEY FOSS",
   "type": 52,
-  "updated": "2026-11-28T01:28:41+00:00"
+  "updated": "2026-12-19T02:43:00+00:00"
  },
  "366772750": {
   "destination": "",
@@ -621,7 +621,7 @@
   "imo": 0,
   "name": "ROSARIO",
   "type": 31,
-  "updated": "2026-12-18T15:42:18+00:00"
+  "updated": "2026-12-19T02:42:18+00:00"
  },
  "366978710": {
   "destination": "US^0UNV>?? ???",
@@ -725,7 +725,7 @@
   "imo": 0,
   "name": "DAVID B",
   "type": 60,
-  "updated": "2026-12-18T02:49:13+00:00"
+  "updated": "2026-12-19T02:43:13+00:00"
  },
  "367122990": {
   "destination": "JUNEAU",
@@ -765,6 +765,19 @@
   "name": "COLUMBIA",
   "type": 60,
   "updated": "2026-12-04T18:26:24+00:00"
+ },
+ "367147690": {
+  "destination": "ANACORTES",
+  "dimension": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0
+  },
+  "imo": 0,
+  "name": "ROYAL TERN",
+  "type": 54,
+  "updated": "2026-12-19T02:42:37+00:00"
  },
  "367183360": {
   "destination": "FERNDALE",
@@ -1196,7 +1209,7 @@
   "updated": "2026-12-17T23:49:12+00:00"
  },
  "368127000": {
-  "destination": "US OTS",
+  "destination": "US OTS W ANCH",
   "dimension": {
    "A": 207,
    "B": 44,
@@ -1206,7 +1219,7 @@
   "imo": 9642083,
   "name": "WASHINGTON",
   "type": 80,
-  "updated": "2026-12-18T15:42:04+00:00"
+  "updated": "2026-12-19T02:42:05+00:00"
  },
  "368170080": {
   "destination": "SEATTLE",
@@ -1245,7 +1258,7 @@
   "imo": 0,
   "name": "DAYBREAK",
   "type": 37,
-  "updated": "2026-12-17T23:48:20+00:00"
+  "updated": "2026-12-19T02:42:20+00:00"
  },
  "368240710": {
   "destination": "ANACORTES",
@@ -1349,7 +1362,7 @@
   "imo": 0,
   "name": "DUTCHMAN",
   "type": 30,
-  "updated": "2026-12-18T02:50:01+00:00"
+  "updated": "2026-12-19T02:44:19+00:00"
  },
  "368414830": {
   "destination": "BELLINGHAM",
@@ -1544,7 +1557,7 @@
   "imo": 9539925,
   "name": "ARDMORE SEAVENTURE",
   "type": 80,
-  "updated": "2026-12-18T15:41:47+00:00"
+  "updated": "2026-12-19T02:44:23+00:00"
  },
  "538005036": {
   "destination": "US OTS",
@@ -1687,7 +1700,7 @@
   "imo": 9710490,
   "name": "SEAWAYS KENOSHA",
   "type": 80,
-  "updated": "2026-12-17T23:49:29+00:00"
+  "updated": "2026-12-19T02:43:29+00:00"
  },
  "636021942": {
   "destination": "USOTS",
