@@ -296,7 +296,7 @@
   "imo": 9492684,
   "name": "DUBLIN SEA",
   "type": 57,
-  "updated": "2026-12-18T15:41:12+00:00"
+  "updated": "2026-12-20T20:11:13+00:00"
  },
  "338725000": {
   "destination": "ANACORTES WA",
@@ -452,7 +452,7 @@
   "imo": 7808140,
   "name": "WSF CHELAN",
   "type": 60,
-  "updated": "2026-12-17T02:53:56+00:00"
+  "updated": "2026-12-20T20:11:59+00:00"
  },
  "366710820": {
   "destination": "WSF TERMINAL",
@@ -481,7 +481,7 @@
   "updated": "2026-12-17T15:59:57+00:00"
  },
  "366767140": {
-  "destination": "ANACORTES",
+  "destination": "PUGET SOUND OPS",
   "dimension": {
    "A": 26,
    "B": 21,
@@ -491,7 +491,7 @@
   "imo": 9070266,
   "name": "GARTH FOSS",
   "type": 31,
-  "updated": "2026-12-10T04:43:27+00:00"
+  "updated": "2026-12-20T20:12:12+00:00"
  },
  "366767150": {
   "destination": "PUGET SOUND OPS",
@@ -572,7 +572,7 @@
   "updated": "2026-12-04T09:41:18+00:00"
  },
  "366936650": {
-  "destination": "SHELTER BAY",
+  "destination": "BELLINGHAM",
   "dimension": {
    "A": 6,
    "B": 12,
@@ -582,7 +582,7 @@
   "imo": 0,
   "name": "NEREID",
   "type": 37,
-  "updated": "2026-11-22T17:42:06+00:00"
+  "updated": "2026-12-20T20:12:17+00:00"
  },
  "366973710": {
   "destination": "PUGET SOUND OPS",
@@ -673,7 +673,7 @@
   "imo": 0,
   "name": "KARLUK",
   "type": 30,
-  "updated": "2026-12-18T15:41:58+00:00"
+  "updated": "2026-12-20T20:12:08+00:00"
  },
  "367103880": {
   "destination": "DELTA BC",
@@ -933,7 +933,7 @@
   "imo": 0,
   "name": "ZORRO",
   "type": 37,
-  "updated": "2026-12-17T23:48:17+00:00"
+  "updated": "2026-12-20T20:12:18+00:00"
  },
  "367499470": {
   "destination": "ANACORTES",
@@ -1297,7 +1297,7 @@
   "imo": 0,
   "name": "FACING WEST",
   "type": 37,
-  "updated": "2026-12-17T16:00:00+00:00"
+  "updated": "2026-12-20T20:12:05+00:00"
  },
  "368255870": {
   "destination": "ANACORTES",
@@ -1596,7 +1596,7 @@
   "imo": 9893113,
   "name": "PACIFIC CORAL",
   "type": 80,
-  "updated": "2026-12-18T23:39:48+00:00"
+  "updated": "2026-12-20T20:12:35+00:00"
  },
  "538010470": {
   "destination": "CAVAN>USOTS",
