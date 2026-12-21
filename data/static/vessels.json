@@ -166,7 +166,7 @@
   "imo": 8213249,
   "name": "COASTAL NOMAD",
   "type": 70,
-  "updated": "2026-12-20T23:43:59+00:00"
+  "updated": "2026-12-21T02:43:57+00:00"
  },
  "311001157": {
   "destination": "JPKWS>USFDT",
@@ -322,7 +322,7 @@
   "imo": 9877597,
   "name": "CAPE HATTERAS",
   "type": 57,
-  "updated": "2026-12-20T23:44:36+00:00"
+  "updated": "2026-12-21T02:44:36+00:00"
  },
  "338922000": {
   "destination": "BURROWS BAY",
@@ -751,7 +751,7 @@
   "imo": 0,
   "name": "CRANE",
   "type": 30,
-  "updated": "2026-12-20T23:44:32+00:00"
+  "updated": "2026-12-21T02:44:32+00:00"
  },
  "367124390": {
   "destination": "NEPUNE BEACH",
@@ -803,7 +803,7 @@
   "imo": 57121100,
   "name": "OLYMPIC SCOUT",
   "type": 31,
-  "updated": "2026-12-20T23:42:14+00:00"
+  "updated": "2026-12-21T02:46:45+00:00"
  },
  "367301480": {
   "destination": "ANACORTES",
@@ -829,7 +829,7 @@
   "imo": 0,
   "name": "SAN JUAN ENTERPRISE",
   "type": 0,
-  "updated": "2026-12-18T23:39:41+00:00"
+  "updated": "2026-12-21T02:45:44+00:00"
  },
  "367347000": {
   "destination": "ANACORTES,WA",
@@ -985,7 +985,7 @@
   "imo": 0,
   "name": "HENRY ISLAND",
   "type": 70,
-  "updated": "2026-12-20T16:15:05+00:00"
+  "updated": "2026-12-21T02:45:05+00:00"
  },
  "367649320": {
   "destination": "",
@@ -1089,7 +1089,7 @@
   "imo": 0,
   "name": "ZENITH",
   "type": 30,
-  "updated": "2026-12-18T15:40:45+00:00"
+  "updated": "2026-12-21T02:46:49+00:00"
  },
  "367771000": {
   "destination": "ANACORTES",
@@ -1128,7 +1128,7 @@
   "imo": 0,
   "name": "NORDLAND II",
   "type": 69,
-  "updated": "2026-12-20T16:15:13+00:00"
+  "updated": "2026-12-21T02:46:02+00:00"
  },
  "368006870": {
   "destination": "US ANA",
@@ -1570,7 +1570,7 @@
   "imo": 9539925,
   "name": "ARDMORE SEAVENTURE",
   "type": 80,
-  "updated": "2026-12-19T02:44:23+00:00"
+  "updated": "2026-12-21T02:46:15+00:00"
  },
  "538005036": {
   "destination": "US OTS",
