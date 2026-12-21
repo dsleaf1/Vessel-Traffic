@@ -324,6 +324,19 @@
   "type": 57,
   "updated": "2026-12-21T02:44:36+00:00"
  },
+ "338854000": {
+  "destination": "SEATTLE",
+  "dimension": {
+   "A": 8,
+   "B": 24,
+   "C": 1,
+   "D": 8
+  },
+  "imo": 9962486,
+  "name": "WESTERN TITAN",
+  "type": 32,
+  "updated": "2026-12-21T09:48:09+00:00"
+ },
  "338922000": {
   "destination": "BURROWS BAY",
   "dimension": {
@@ -504,7 +517,7 @@
   "imo": 9070266,
   "name": "GARTH FOSS",
   "type": 31,
-  "updated": "2026-12-20T23:42:29+00:00"
+  "updated": "2026-12-21T09:49:19+00:00"
  },
  "366767150": {
   "destination": "PUGET SOUND OPS",
@@ -517,7 +530,7 @@
   "imo": 9070254,
   "name": "LINDSEY FOSS",
   "type": 52,
-  "updated": "2026-12-19T02:43:00+00:00"
+  "updated": "2026-12-21T09:47:27+00:00"
  },
  "366772750": {
   "destination": "",
@@ -790,7 +803,7 @@
   "imo": 0,
   "name": "ROYAL TERN",
   "type": 54,
-  "updated": "2026-12-19T02:42:37+00:00"
+  "updated": "2026-12-21T09:47:20+00:00"
  },
  "367183360": {
   "destination": "FERNDALE",
@@ -998,7 +1011,7 @@
   "imo": 97202510,
   "name": "WSF SAMISH",
   "type": 60,
-  "updated": "2026-12-18T08:55:30+00:00"
+  "updated": "2026-12-21T09:49:32+00:00"
  },
  "367677130": {
   "destination": "PORT ANGELES",
@@ -1284,7 +1297,7 @@
   "imo": 0,
   "name": "DIVERTIMENTO",
   "type": 37,
-  "updated": "2026-12-17T20:29:23+00:00"
+  "updated": "2026-12-21T09:47:23+00:00"
  },
  "368250000": {
   "destination": "KETCHIKAN",
@@ -1478,8 +1491,8 @@
   },
   "imo": 9272060,
   "name": "OCEAN GUARDIAN",
-  "type": 98,
-  "updated": "2026-12-20T23:44:03+00:00"
+  "type": 0,
+  "updated": "2026-12-21T09:50:03+00:00"
  },
  "369264000": {
   "destination": "LOCAL",
@@ -1597,6 +1610,19 @@
   "name": "NAKHAL SILVER",
   "type": 80,
   "updated": "2026-11-29T03:40:44+00:00"
+ },
+ "538008826": {
+  "destination": "USOTS",
+  "dimension": {
+   "A": 147,
+   "B": 36,
+   "C": 8,
+   "D": 24
+  },
+  "imo": 9905423,
+  "name": "PELICAN MARINER",
+  "type": 80,
+  "updated": "2026-12-21T09:49:17+00:00"
  },
  "538009206": {
   "destination": "USFDT",
@@ -1716,7 +1742,7 @@
   "updated": "2026-11-29T20:55:47+00:00"
  },
  "636016949": {
-  "destination": "MXTPB>USCP4",
+  "destination": "USCP4>CLIQQ",
   "dimension": {
    "A": 147,
    "B": 36,
@@ -1726,7 +1752,7 @@
   "imo": 9710490,
   "name": "SEAWAYS KENOSHA",
   "type": 80,
-  "updated": "2026-12-19T02:43:29+00:00"
+  "updated": "2026-12-21T09:49:35+00:00"
  },
  "636021942": {
   "destination": "USOTS",
@@ -1765,7 +1791,7 @@
   "imo": 9945203,
   "name": "BOREAL VOYAGER",
   "type": 80,
-  "updated": "2026-12-17T23:49:30+00:00"
+  "updated": "2026-12-21T09:49:30+00:00"
  },
  "636024866": {
   "destination": "CHERRY POINT",
