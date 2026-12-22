@@ -140,7 +140,7 @@
   "imo": 0,
   "name": "FALCON ARROW",
   "type": 50,
-  "updated": "2026-12-05T01:16:12+00:00"
+  "updated": "2026-12-22T01:52:17+00:00"
  },
  "303656000": {
   "destination": "USCP4>USCLM",
@@ -556,7 +556,7 @@
   "imo": 8835360,
   "name": "WSF YAKIMA",
   "type": 0,
-  "updated": "2026-12-21T19:34:59+00:00"
+  "updated": "2026-12-22T01:53:02+00:00"
  },
  "366773090": {
   "destination": "",
@@ -884,7 +884,7 @@
   "updated": "2026-12-10T04:44:02+00:00"
  },
  "367353090": {
-  "destination": "PORT ANGELES, WA",
+  "destination": "PORT ANGELES,WA",
   "dimension": {
    "A": 150,
    "B": 33,
@@ -894,7 +894,7 @@
   "imo": 9408114,
   "name": "SUNSHINE STATE",
   "type": 80,
-  "updated": "2026-11-30T02:35:16+00:00"
+  "updated": "2026-12-22T01:53:16+00:00"
  },
  "367371840": {
   "destination": "ANACORTES",
@@ -972,7 +972,7 @@
   "imo": 0,
   "name": "ZORRO",
   "type": 37,
-  "updated": "2026-12-20T20:12:18+00:00"
+  "updated": "2026-12-22T01:54:22+00:00"
  },
  "367499470": {
   "destination": "ANACORTES",
@@ -1115,7 +1115,7 @@
   "imo": 0,
   "name": "ZENITH",
   "type": 30,
-  "updated": "2026-12-21T19:34:50+00:00"
+  "updated": "2026-12-22T01:52:56+00:00"
  },
  "367771000": {
   "destination": "ANACORTES",
@@ -1141,7 +1141,7 @@
   "imo": 0,
   "name": "SEA BEAR",
   "type": 37,
-  "updated": "2026-12-21T19:35:14+00:00"
+  "updated": "2026-12-22T01:53:14+00:00"
  },
  "368004090": {
   "destination": "ANACORTES",
@@ -1235,7 +1235,7 @@
   "updated": "2026-11-22T17:43:07+00:00"
  },
  "368113590": {
-  "destination": "FRIDAY HARBOR",
+  "destination": "ANACORTES",
   "dimension": {
    "A": 23,
    "B": 4,
@@ -1245,7 +1245,7 @@
   "imo": 0,
   "name": "SAN JUAN CHARGER",
   "type": 0,
-  "updated": "2026-12-17T23:49:12+00:00"
+  "updated": "2026-12-22T01:52:44+00:00"
  },
  "368127000": {
   "destination": "US OTS W ANCH",
@@ -1297,7 +1297,7 @@
   "imo": 0,
   "name": "DAYBREAK",
   "type": 37,
-  "updated": "2026-12-19T02:42:20+00:00"
+  "updated": "2026-12-22T01:54:22+00:00"
  },
  "368240710": {
   "destination": "ANACORTES",
@@ -1310,7 +1310,7 @@
   "imo": 0,
   "name": "DIVERTIMENTO",
   "type": 37,
-  "updated": "2026-12-21T19:35:23+00:00"
+  "updated": "2026-12-22T01:53:23+00:00"
  },
  "368250000": {
   "destination": "KETCHIKAN",
@@ -1690,7 +1690,7 @@
   "updated": "2026-12-12T18:59:58+00:00"
  },
  "538071343": {
-  "destination": "ANACORTES",
+  "destination": "N\\A",
   "dimension": {
    "A": 23,
    "B": 0,
@@ -1700,7 +1700,7 @@
   "imo": 0,
   "name": "BUFFALO NICKEL",
   "type": 37,
-  "updated": "2026-12-20T16:15:36+00:00"
+  "updated": "2026-12-22T01:52:00+00:00"
  },
  "563080300": {
   "destination": "CAVAN",
