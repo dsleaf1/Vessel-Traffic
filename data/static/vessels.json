@@ -452,7 +452,7 @@
   "imo": 7308322,
   "name": "WESTWARD",
   "type": 30,
-  "updated": "2026-12-20T23:41:45+00:00"
+  "updated": "2026-12-22T16:11:50+00:00"
  },
  "366695810": {
   "destination": "LOCAL SHIFTS",
@@ -517,7 +517,7 @@
   "imo": 7802536,
   "name": "U.S. INTREPID",
   "type": 30,
-  "updated": "2026-12-17T15:59:57+00:00"
+  "updated": "2026-12-22T16:11:58+00:00"
  },
  "366767140": {
   "destination": "PUGET SOUND OPS",
@@ -530,7 +530,7 @@
   "imo": 9070266,
   "name": "GARTH FOSS",
   "type": 31,
-  "updated": "2026-12-21T09:49:19+00:00"
+  "updated": "2026-12-22T16:09:35+00:00"
  },
  "366767150": {
   "destination": "PUGET SOUND OPS",
@@ -790,7 +790,7 @@
   "imo": 8978485,
   "name": "NRC COLUMBIA",
   "type": 54,
-  "updated": "2026-12-21T19:34:57+00:00"
+  "updated": "2026-12-22T16:10:57+00:00"
  },
  "367144000": {
   "destination": "BELLINGHAM",
@@ -845,7 +845,7 @@
   "updated": "2026-12-18T08:57:14+00:00"
  },
  "367313160": {
-  "destination": "ORCAS OBST.PASS",
+  "destination": "ANACORTES",
   "dimension": {
    "A": 23,
    "B": 7,
@@ -855,7 +855,7 @@
   "imo": 0,
   "name": "SAN JUAN ENTERPRISE",
   "type": 0,
-  "updated": "2026-12-21T19:34:27+00:00"
+  "updated": "2026-12-22T16:09:17+00:00"
  },
  "367347000": {
   "destination": "ANACORTES,WA",
@@ -986,6 +986,19 @@
   "name": "SEA STAR 7",
   "type": 0,
   "updated": "2026-12-20T23:42:58+00:00"
+ },
+ "367551230": {
+  "destination": "SALISH SEA OPS",
+  "dimension": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0
+  },
+  "imo": 0,
+  "name": "SKAGIT",
+  "type": 52,
+  "updated": "2026-12-22T16:11:40+00:00"
  },
  "367573820": {
   "destination": "SEATTLE WA",
@@ -1141,7 +1154,7 @@
   "imo": 0,
   "name": "SEA BEAR",
   "type": 37,
-  "updated": "2026-12-22T01:53:14+00:00"
+  "updated": "2026-12-22T16:11:15+00:00"
  },
  "368004090": {
   "destination": "ANACORTES",
@@ -1336,7 +1349,7 @@
   "imo": 0,
   "name": "FACING WEST",
   "type": 37,
-  "updated": "2026-12-20T20:12:05+00:00"
+  "updated": "2026-12-22T16:12:08+00:00"
  },
  "368255870": {
   "destination": "ANACORTES",
