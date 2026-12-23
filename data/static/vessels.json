@@ -478,7 +478,7 @@
   "imo": 7808140,
   "name": "WSF CHELAN",
   "type": 60,
-  "updated": "2026-12-23T01:42:45+00:00"
+  "updated": "2026-12-23T07:54:45+00:00"
  },
  "366710820": {
   "destination": "WSF TERMINAL",
@@ -1089,7 +1089,7 @@
   "imo": 0,
   "name": "PINTAIL",
   "type": 70,
-  "updated": "2026-12-23T01:40:37+00:00"
+  "updated": "2026-12-23T07:52:37+00:00"
  },
  "367741150": {
   "destination": "ANACORTES",
@@ -1154,7 +1154,7 @@
   "imo": 0,
   "name": "SEA BEAR",
   "type": 37,
-  "updated": "2026-12-22T16:11:15+00:00"
+  "updated": "2026-12-23T07:53:15+00:00"
  },
  "368004090": {
   "destination": "ANACORTES",
@@ -1258,7 +1258,7 @@
   "imo": 0,
   "name": "SAN JUAN CHARGER",
   "type": 0,
-  "updated": "2026-12-22T01:52:44+00:00"
+  "updated": "2026-12-23T07:52:46+00:00"
  },
  "368127000": {
   "destination": "US OTS W ANCH",
@@ -1310,7 +1310,7 @@
   "imo": 0,
   "name": "DAYBREAK",
   "type": 37,
-  "updated": "2026-12-22T21:30:23+00:00"
+  "updated": "2026-12-23T07:54:25+00:00"
  },
  "368240710": {
   "destination": "ANACORTES",
@@ -1323,7 +1323,7 @@
   "imo": 0,
   "name": "DIVERTIMENTO",
   "type": 37,
-  "updated": "2026-12-23T01:41:23+00:00"
+  "updated": "2026-12-23T07:53:23+00:00"
  },
  "368250000": {
   "destination": "KETCHIKAN",
@@ -1349,7 +1349,7 @@
   "imo": 0,
   "name": "FACING WEST",
   "type": 37,
-  "updated": "2026-12-23T01:42:09+00:00"
+  "updated": "2026-12-23T07:54:13+00:00"
  },
  "368255870": {
   "destination": "ANACORTES",
@@ -1713,7 +1713,7 @@
   "imo": 9414266,
   "name": "ARGENT HIBISCUS",
   "type": 82,
-  "updated": "2026-12-23T01:41:58+00:00"
+  "updated": "2026-12-23T07:53:58+00:00"
  },
  "538071343": {
   "destination": "N\\A",
