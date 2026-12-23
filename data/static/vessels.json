@@ -478,7 +478,7 @@
   "imo": 7808140,
   "name": "WSF CHELAN",
   "type": 60,
-  "updated": "2026-12-22T21:29:59+00:00"
+  "updated": "2026-12-23T01:42:45+00:00"
  },
  "366710820": {
   "destination": "WSF TERMINAL",
@@ -517,7 +517,7 @@
   "imo": 7802536,
   "name": "U.S. INTREPID",
   "type": 30,
-  "updated": "2026-12-22T16:11:58+00:00"
+  "updated": "2026-12-23T01:42:00+00:00"
  },
  "366767140": {
   "destination": "PUGET SOUND OPS",
@@ -660,7 +660,7 @@
   "imo": 0,
   "name": "ROSARIO",
   "type": 31,
-  "updated": "2026-12-21T19:34:19+00:00"
+  "updated": "2026-12-23T01:40:20+00:00"
  },
  "366978710": {
   "destination": "US^0UNV>?? ???",
@@ -715,7 +715,7 @@
   "updated": "2026-12-20T20:12:08+00:00"
  },
  "367103880": {
-  "destination": "DELTA BC",
+  "destination": "SEATTLE",
   "dimension": {
    "A": 6,
    "B": 16,
@@ -725,7 +725,7 @@
   "imo": 0,
   "name": "TRIUMPH",
   "type": 52,
-  "updated": "2026-12-15T08:33:39+00:00"
+  "updated": "2026-12-23T01:42:17+00:00"
  },
  "367109000": {
   "destination": "PORT ANGELES WA",
@@ -741,7 +741,7 @@
   "updated": "2026-12-12T03:45:05+00:00"
  },
  "367115000": {
-  "destination": "",
+  "destination": "US^0UGH>016S",
   "dimension": {
    "A": 9,
    "B": 31,
@@ -751,7 +751,7 @@
   "imo": 9405394,
   "name": "OSPREY",
   "type": 52,
-  "updated": "2026-11-25T04:12:42+00:00"
+  "updated": "2026-12-23T01:41:03+00:00"
  },
  "367122330": {
   "destination": "US BLI",
@@ -1089,7 +1089,7 @@
   "imo": 0,
   "name": "PINTAIL",
   "type": 70,
-  "updated": "2026-12-18T15:40:36+00:00"
+  "updated": "2026-12-23T01:40:37+00:00"
  },
  "367741150": {
   "destination": "ANACORTES",
@@ -1297,7 +1297,7 @@
   "imo": 0,
   "name": "GALLIVANT",
   "type": 37,
-  "updated": "2026-12-22T21:29:57+00:00"
+  "updated": "2026-12-23T01:41:57+00:00"
  },
  "368199130": {
   "destination": "ANACORTES",
@@ -1323,7 +1323,7 @@
   "imo": 0,
   "name": "DIVERTIMENTO",
   "type": 37,
-  "updated": "2026-12-22T01:53:23+00:00"
+  "updated": "2026-12-23T01:41:23+00:00"
  },
  "368250000": {
   "destination": "KETCHIKAN",
@@ -1349,7 +1349,7 @@
   "imo": 0,
   "name": "FACING WEST",
   "type": 37,
-  "updated": "2026-12-22T16:12:08+00:00"
+  "updated": "2026-12-23T01:42:09+00:00"
  },
  "368255870": {
   "destination": "ANACORTES",
@@ -1453,7 +1453,7 @@
   "imo": 7809455,
   "name": "PATRICIA_LEE",
   "type": 30,
-  "updated": "2026-12-17T20:30:26+00:00"
+  "updated": "2026-12-23T01:42:39+00:00"
  },
  "369037000": {
   "destination": "LONG BEACH, CA",
@@ -1701,6 +1701,19 @@
   "name": "DELOS T",
   "type": 80,
   "updated": "2026-12-12T18:59:58+00:00"
+ },
+ "538012660": {
+  "destination": "US ANA",
+  "dimension": {
+   "A": 151,
+   "B": 23,
+   "C": 21,
+   "D": 7
+  },
+  "imo": 9414266,
+  "name": "ARGENT HIBISCUS",
+  "type": 82,
+  "updated": "2026-12-23T01:41:58+00:00"
  },
  "538071343": {
   "destination": "N\\A",
